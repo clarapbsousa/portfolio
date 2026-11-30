@@ -3,14 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "npm run fetch-data && NEXT_DISABLE_TURBOPACK=1 next dev",
-    "build": "npm run fetch-data; next build",
-    "fetch-data": "node scripts/fetch-kv-data.mjs",
+    "dev": "NEXT_DISABLE_TURBOPACK=1 next dev",
+    "build": "next build",
     "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
-    "fast-xml-parser": "^5.8.0",
     "next": "^16.2.6",
     "next-intl": "^4.13.0",
     "react": "19.2.3",

@@ -12,7 +12,6 @@
   "Nav": {
     "about": "Über mich",
     "projects": "Projekte",
-    "media": "Bücher & Filme",
     "contact": "Kontakt"
   },
   "Footer": {
@@ -35,25 +34,6 @@
     "source": "GitHub",
     "website": "Website",
     "year": "2025"
-  },
-  "Media": {
-    "title": "Bücher & Filme",
-    "subtitle": "Was mein Denken prägt",
-    "currentlyReading": "📚 Aktuell gelesen",
-    "recentlyRead": "Kürzlich gelesen",
-    "recentlyWatched": "🎬 Kürzlich gesehen",
-    "bookPlaceholder": "BUCH",
-    "filmPlaceholder": "FILM",
-    "goodreadsUnavailable": "Goodreads nicht verfügbar",
-    "goodreadsUnavailableSub": "Derzeit ist es nicht möglich, Bücher von Goodreads zu laden.",
-    "noBooksFound": "Keine Bücher gefunden",
-    "updateGoodreads": "Aktualisiere dein Goodreads-Regal",
-    "noRecentReads": "Noch keine kürzlichen Lesungen",
-    "updateReadShelf": "Aktualisiere dein Goodreads-Leseregal",
-    "letterboxdUnavailable": "Letterboxd nicht verfügbar",
-    "letterboxdUnavailableSub": "Derzeit ist es nicht möglich, Filme von Letterboxd zu laden.",
-    "noFilmsFound": "Keine Filme gefunden",
-    "updateLetterboxd": "Aktualisiere dein Letterboxd-Tagebuch"
   },
   "Contact": {
     "title": "Lass uns zusammenarbeiten",

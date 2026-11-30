@@ -12,7 +12,6 @@
   "Nav": {
     "about": "Om mig",
     "projects": "Projekter",
-    "media": "Bøger & Film",
     "contact": "Kontakt"
   },
   "Footer": {
@@ -35,25 +34,6 @@
     "source": "GitHub",
     "website": "Website",
     "year": "2025"
-  },
-  "Media": {
-    "title": "Bøger & Film",
-    "subtitle": "Hvad former min tankegang",
-    "currentlyReading": "📚 Læser i øjeblikket",
-    "recentlyRead": "Nyligt læst",
-    "recentlyWatched": "🎬 Nyligt set",
-    "bookPlaceholder": "BOG",
-    "filmPlaceholder": "FILM",
-    "goodreadsUnavailable": "Goodreads ikke tilgængelig",
-    "goodreadsUnavailableSub": "Det er i øjeblikket ikke muligt at overføre bøger fra Goodreads.",
-    "noBooksFound": "Ingen bøger fundet",
-    "updateGoodreads": "Opdater din Goodreads-hylde",
-    "noRecentReads": "Endnu ingen nylige læsninger",
-    "updateReadShelf": "Opdater din Goodreads læste-hylde",
-    "letterboxdUnavailable": "Letterboxd ikke tilgængelig",
-    "letterboxdUnavailableSub": "Det er i øjeblikket ikke muligt at overføre film fra Letterboxd.",
-    "noFilmsFound": "Ingen film fundet",
-    "updateLetterboxd": "Opdater din Letterboxd-dagbog"
   },
   "Contact": {
     "title": "Lad os arbejde sammen",

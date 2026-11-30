@@ -12,7 +12,6 @@
   "Nav": {
     "about": "About",
     "projects": "Projects",
-    "media": "Books & Films",
     "contact": "Contact"
   },
   "Footer": {
@@ -35,25 +34,6 @@
     "source": "GitHub",
     "website": "Website",
     "year": "2025"
-  },
-  "Media": {
-    "title": "Books & Movies",
-    "subtitle": "What shapes my thinking",
-    "currentlyReading": "📚 Currently Reading",
-    "recentlyRead": "Recently Read",
-    "recentlyWatched": "🎬 Recently Watched",
-    "bookPlaceholder": "BOOK",
-    "filmPlaceholder": "FILM",
-    "goodreadsUnavailable": "Goodreads unavailable",
-    "goodreadsUnavailableSub": "Currently, it is not possible to load books from Goodreads.",
-    "noBooksFound": "No books found",
-    "updateGoodreads": "Update your Goodreads shelf",
-    "noRecentReads": "No recent reads yet",
-    "updateReadShelf": "Update your Goodreads read shelf",
-    "letterboxdUnavailable": "Letterboxd unavailable",
-    "letterboxdUnavailableSub": "Currently, it is not possible to load films from Letterboxd.",
-    "noFilmsFound": "No films found",
-    "updateLetterboxd": "Update your Letterboxd diary"
   },
   "Contact": {
     "title": "Let's work together",

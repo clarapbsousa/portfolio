@@ -12,7 +12,6 @@
   "Nav": {
     "about": "Sobre",
     "projects": "Projetos",
-    "media": "Livros & Filmes",
     "contact": "Contacto"
   },
   "Footer": {
@@ -35,25 +34,6 @@
     "source": "GitHub",
     "website": "Website",
     "year": "2025"
-  },
-  "Media": {
-    "title": "Livros & Filmes",
-    "subtitle": "O que molda o meu pensamento",
-    "currentlyReading": "📚 A Ler Atualmente",
-    "recentlyRead": "Lido Recentemente",
-    "recentlyWatched": "🎬 Visto Recentemente",
-    "bookPlaceholder": "LIVRO",
-    "filmPlaceholder": "FILME",
-    "goodreadsUnavailable": "Goodreads indisponível",
-    "goodreadsUnavailableSub": "De momento, não foi possível carregar os livros do Goodreads.",
-    "noBooksFound": "Nenhum livro encontrado",
-    "updateGoodreads": "Atualiza a tua estante do Goodreads",
-    "noRecentReads": "Ainda sem leituras recentes",
-    "updateReadShelf": "Atualiza a tua estante de lidos do Goodreads",
-    "letterboxdUnavailable": "Letterboxd indisponível",
-    "letterboxdUnavailableSub": "De momento, não foi possível carregar os filmes do Letterboxd.",
-    "noFilmsFound": "Nenhum filme encontrado",
-    "updateLetterboxd": "Atualiza o teu diário do Letterboxd"
   },
   "Contact": {
     "title": "Vamos trabalhar juntos",

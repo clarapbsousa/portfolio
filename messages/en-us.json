@@ -4,8 +4,6 @@
     "closeNavigation": "Close navigation",
     "github": "GitHub",
     "linkedin": "LinkedIn",
-    "letterboxd": "Letterboxd",
-    "goodreads": "Goodreads",
     "roleLineOne": "MSc Computer Science @ UCPH",
     "roleLineTwo": "Software Engineer · FEUP Graduate"
   },
@@ -22,15 +20,13 @@
     "greeting": "Hi, I'm Clara.",
     "title": "Most of my best features started as someone's complaint.",
     "subtitle": "Software engineer studying Computer Science (Machine Learning) at KU and working as an AI Solutions Consultant at MAP. I build accessible, maintainable products across interfaces, data and AI, the kind I'd want on my own screen. I start by listening and stay until it's deployed.",
+    "linkedin": "LinkedIn",
     "sendEmail": "Send Email",
     "myResume": "My Resume",
-    "stackTitle": "Tech Stack",
     "stack": {
       "frontend": "Frontend",
       "backend": "Backend",
-      "aiMl": "AI & ML",
-      "dataDevops": "Data & DevOps",
-      "aiTools": "AI Dev Tools"
+      "aiMl": "AI & ML"
     }
   },
   "Experience": {
@@ -64,11 +60,9 @@
   "Contact": {
     "title": "Let's work together",
     "reachOut": "Feel free to reach out at",
-    "checkOut": "Check out my GitHub and LinkedIn to see my work, or visit my Goodreads and Letterboxd to see what movies and books I'm enjoying.",
+    "checkOut": "Check out my GitHub and LinkedIn to see my work.",
     "github": "GitHub",
-    "linkedin": "Linkedin",
-    "letterboxd": "Letterboxd",
-    "goodreads": "Goodreads"
+    "linkedin": "LinkedIn"
   },
   "LanguageSwitcher": {
     "english": "English",

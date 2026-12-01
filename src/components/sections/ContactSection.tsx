@@ -28,12 +28,6 @@ export default function ContactSection() {
                         <a href="https://linkedin.com/in/clarapbsousa" className="contact-link">
                             {t("linkedin")}
                         </a>
-                        <a href="https://boxd.it/bItH7" className="contact-link">
-                            {t("letterboxd")}
-                        </a>
-                        <a href="https://goodreads.com/clarapbsousa" className="contact-link">
-                          {t("goodreads")}
-                        </a>
                     </div>
                 </div>
             </div>

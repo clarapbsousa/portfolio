@@ -4,8 +4,6 @@
     "closeNavigation": "Navigation schließen",
     "github": "GitHub",
     "linkedin": "LinkedIn",
-    "letterboxd": "Letterboxd",
-    "goodreads": "Goodreads",
     "roleLineOne": "Master in Informatik @ UCPH",
     "roleLineTwo": "Software Engineer · FEUP Absolventin"
   },
@@ -22,15 +20,13 @@
     "greeting": "Hi, ich bin Clara.",
     "title": "Meine besten Features haben meistens als Beschwerde von jemandem angefangen.",
     "subtitle": "Softwareentwicklerin, die Informatik (Machine Learning) an der KU studiert und als AI Solutions Consultant bei MAP arbeitet. Ich entwickle barrierefreie, wartbare Produkte an der Schnittstelle von Interfaces, Daten und KI – solche, die ich selbst auf meinem Bildschirm haben möchte. Ich fange mit Zuhören an und bleibe, bis es live ist.",
+    "linkedin": "LinkedIn",
     "sendEmail": "E-Mail senden",
     "myResume": "Mein Lebenslauf",
-    "stackTitle": "Tech-Stack",
     "stack": {
       "frontend": "Frontend",
       "backend": "Backend",
-      "aiMl": "KI & ML",
-      "dataDevops": "Daten & DevOps",
-      "aiTools": "KI-Tools"
+      "aiMl": "KI & ML"
     }
   },
   "Experience": {
@@ -64,11 +60,9 @@
   "Contact": {
     "title": "Lass uns zusammenarbeiten",
     "reachOut": "Zögere nicht, mich zu kontaktieren unter",
-    "checkOut": "Schau dir mein GitHub und LinkedIn an, um meine Arbeit zu sehen, oder besuche Goodreads und Letterboxd, um zu sehen, welche Filme und Bücher ich gerade genieße.",
+    "checkOut": "Schau dir mein GitHub und LinkedIn an, um meine Arbeit zu sehen.",
     "github": "GitHub",
-    "linkedin": "Linkedin",
-    "letterboxd": "Letterboxd",
-    "goodreads": "Goodreads"
+    "linkedin": "LinkedIn"
   },
   "LanguageSwitcher": {
     "english": "English",

@@ -99,8 +99,6 @@ export default function HomeShell({ children }: HomeShellProps) {
 				closeLabel={t("Header.closeNavigation")}
 				githubTitle={t("Header.github")}
 				linkedinTitle={t("Header.linkedin")}
-				letterboxdTitle={t("Header.letterboxd")}
-				goodreadsTitle={t("Header.goodreads")}
 			/>
 			<main className="main-content">
 				{children}

@@ -4,8 +4,6 @@
     "closeNavigation": "Luk navigation",
     "github": "GitHub",
     "linkedin": "LinkedIn",
-    "letterboxd": "Letterboxd",
-    "goodreads": "Goodreads",
     "roleLineOne": "Kandidat i Datalogi @ UCPH",
     "roleLineTwo": "Software Engineer · Dimitteret fra FEUP"
   },
@@ -22,15 +20,13 @@
     "greeting": "Hej, jeg er Clara.",
     "title": "De fleste af mine bedste features startede som nogens klage.",
     "subtitle": "Softwareingeniør, der læser Datalogi (Maskinlæring) på KU og arbejder som AI Solutions Consultant hos MAP. Jeg bygger tilgængelige, vedligeholdelsesvenlige produkter på tværs af interfaces, data og AI – den slags, jeg selv ville have på min skærm. Jeg starter med at lytte og bliver, til det er i drift.",
+    "linkedin": "LinkedIn",
     "sendEmail": "Send e-mail",
     "myResume": "Mit CV",
-    "stackTitle": "Tech-stack",
     "stack": {
       "frontend": "Frontend",
       "backend": "Backend",
-      "aiMl": "AI & ML",
-      "dataDevops": "Data & DevOps",
-      "aiTools": "AI-værktøjer"
+      "aiMl": "AI & ML"
     }
   },
   "Experience": {
@@ -64,11 +60,9 @@
   "Contact": {
     "title": "Lad os arbejde sammen",
     "reachOut": "Tøv ikke med at kontakte mig på",
-    "checkOut": "Tjek mit GitHub og LinkedIn for at se mit arbejde, eller besøg Goodreads og Letterboxd for at se, hvilke film og bøger jeg nyder.",
+    "checkOut": "Tjek mit GitHub og LinkedIn for at se mit arbejde.",
     "github": "GitHub",
-    "linkedin": "Linkedin",
-    "letterboxd": "Letterboxd",
-    "goodreads": "Goodreads"
+    "linkedin": "LinkedIn"
   },
   "LanguageSwitcher": {
     "english": "English",

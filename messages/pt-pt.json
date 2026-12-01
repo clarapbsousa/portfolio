@@ -4,8 +4,6 @@
     "closeNavigation": "Fechar navegação",
     "github": "GitHub",
     "linkedin": "LinkedIn",
-    "letterboxd": "Letterboxd",
-    "goodreads": "Goodreads",
     "roleLineOne": "Mestrado em Ciência da Computação @ UCPH",
     "roleLineTwo": "Engenheira de Software · Licenciada FEUP"
   },
@@ -21,16 +19,14 @@
   "Hero": {
     "greeting": "Olá, sou a Clara.",
     "title": "A maioria das minhas melhores funcionalidades começou como a queixa de alguém.",
-    "subtitle": "Engenheira de software a estudar Ciência da Computação (Machine Learning) na KU e Consultora de Soluções de IA na MAP. Construo produtos acessíveis e sustentáveis entre interfaces, dados e IA, do tipo que eu própria quereria no meu ecrã. Começo por ouvir e fico até estar em produção.",
+    "subtitle": "Engenheira de software a estudar Ciência da Computação (Machine Learning) na KU e a trabalhar como AI Solutions Consultant na MAP. Construo produtos acessíveis e sustentáveis entre interfaces, dados e IA, do tipo que eu própria quereria no meu ecrã. Começo por ouvir e fico até estar em produção.",
+    "linkedin": "LinkedIn",
     "sendEmail": "Enviar Email",
     "myResume": "O Meu CV",
-    "stackTitle": "Stack Tecnológica",
     "stack": {
       "frontend": "Frontend",
       "backend": "Backend",
-      "aiMl": "IA & ML",
-      "dataDevops": "Dados & DevOps",
-      "aiTools": "Ferramentas de IA"
+      "aiMl": "IA & ML"
     }
   },
   "Experience": {
@@ -64,11 +60,9 @@
   "Contact": {
     "title": "Vamos trabalhar juntos",
     "reachOut": "Não hesites em contactar-me em",
-    "checkOut": "Consulta o meu GitHub e LinkedIn para ver o meu trabalho, ou visita o Goodreads e o Letterboxd para ver os filmes e livros que estou ando a ver e ler.",
+    "checkOut": "Consulta o meu GitHub e LinkedIn para ver o meu trabalho.",
     "github": "GitHub",
-    "linkedin": "Linkedin",
-    "letterboxd": "Letterboxd",
-    "goodreads": "Goodreads"
+    "linkedin": "LinkedIn"
   },
   "LanguageSwitcher": {
     "english": "English",

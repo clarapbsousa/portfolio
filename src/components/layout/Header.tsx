@@ -19,8 +19,6 @@ type HeaderProps = {
 	closeLabel: string;
 	githubTitle: string;
 	linkedinTitle: string;
-	letterboxdTitle: string;
-	goodreadsTitle: string;
 };
 
 export default function Header({
@@ -38,8 +36,6 @@ export default function Header({
 	closeLabel,
 	githubTitle,
 	linkedinTitle,
-	letterboxdTitle,
-	goodreadsTitle,
 }: HeaderProps) {
 	return (
 		<>
@@ -124,12 +120,6 @@ export default function Header({
 						<a href="https://linkedin.com/in/clarapbsousa" className="social-link" title={linkedinTitle}>
 							Li
 						</a>
-						<a href="https://boxd.it/bItH7" className="social-link" title={letterboxdTitle}>
-							Lb
-						</a>
-            			<a href="https://www.goodreads.com/clarapbsousa" className="social-link" title={goodreadsTitle}> 
-            				Gr
-            			</a>
 					</div>
 					<div className="sidebar-email">clara.barros.sousa@gmail.com</div>
 				</div>

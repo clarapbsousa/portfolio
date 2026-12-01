@@ -11,6 +11,7 @@
   },
   "Nav": {
     "about": "Om mig",
+    "experience": "Erfaring",
     "projects": "Projekter",
     "contact": "Kontakt"
   },
@@ -18,12 +19,38 @@
     "copyright": "© 2026 Clara Sousa"
   },
   "Hero": {
-    "title": "At bygge software med intention",
-    "subtitle": "Software Engineer med en grad i Computeringeniør fra FEUP og en kandidat i Datalogi (Maskinlæring) undervejs ved UCPH, bygger jeg tilgængelige, vedligeholdelsesvenlige grænseflader og udnytter data og AI til at forme klogere, mere menneskecentrerede produkter.",
+    "greeting": "Hej, jeg er Clara.",
+    "title": "De fleste af mine bedste features startede som nogens klage.",
+    "subtitle": "Softwareingeniør, der læser Datalogi (Maskinlæring) på KU og arbejder som AI Solutions Consultant hos MAP. Jeg bygger tilgængelige, vedligeholdelsesvenlige produkter på tværs af interfaces, data og AI – den slags, jeg selv ville have på min skærm. Jeg starter med at lytte og bliver, til det er i drift.",
     "sendEmail": "Send e-mail",
     "myResume": "Mit CV",
-    "codeName": "Clara",
-    "codeSeeking": "Muligheder for at vokse"
+    "stackTitle": "Tech-stack",
+    "stack": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "aiMl": "AI & ML",
+      "dataDevops": "Data & DevOps",
+      "aiTools": "AI-værktøjer"
+    }
+  },
+  "Experience": {
+    "title": "Erfaring",
+    "present": "nu",
+    "map": {
+      "role": "AI Solutions Consultant (Student)",
+      "teaser": "Ejer et dashboard fra start til slut, formet sammen med ledere og CTO'er.",
+      "description": "Jeg ejer et dashboard fra start til slut, fra det første design til deployment gennem en CI/CD-pipeline. Undervejs i udviklingen mødes jeg løbende med ledere og CTO'er for at forstå, hvad der bremser dem, omsætter det til features og bliver ved med at forfine værktøjet ud fra deres feedback, indtil det passer til, hvordan deres teams faktisk arbejder."
+    },
+    "armis": {
+      "role": "AI & Software Engineer",
+      "teaser": "Byggede AI-agenter, RAG-platforme og chatbots til kunder som Amorim.",
+      "description": "Jeg byggede AI-løsninger til eksterne kunder som Amorim. Det omfattede AI-agenter med Microsoft Semantic Kernel og Azure til at automatisere deres arbejdsgange, en multimodal RAG-platform til at søge i og mærke billeder, video, PDF'er og lyd, chatbots, der sikkert forespørger kundernes databaser, og en OCR- og LLM-pipeline, der omdanner rodede dokumenter til strukturerede data. Internt trænede jeg en anbefalingsmodel til at benchmarke foundation models mod vores egne datasæt."
+    },
+    "pifusion": {
+      "role": "Full Stack Developer",
+      "teaser": "Realtidsovervågning til industrimaskiner.",
+      "description": "Jeg ledte frontend-arkitekturen for en grænseflade til en industriel lejemaskine i React og Next.js. Jeg fokuserede på realtidsdatavisualisering og fjernovervågning og finjusterede rendering og WebSocket-forbindelser, så telemetrien forblev hurtig og stabil."
+    }
   },
   "Projects": {
     "title": "Udvalgte Projekter",

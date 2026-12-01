@@ -11,6 +11,7 @@
   },
   "Nav": {
     "about": "About",
+    "experience": "Experience",
     "projects": "Projects",
     "contact": "Contact"
   },
@@ -18,12 +19,38 @@
     "copyright": "© 2026 Clara Sousa"
   },
   "Hero": {
-    "title": "Building software with intention",
-    "subtitle": "Software Engineer with a Computer Engineering degree from FEUP and currently pursuing a Master's in CS (Machine Learning) at UCPH, I build accessible, maintainable interfaces while leveraging data and AI to shape smarter, more human-centered products.",
+    "greeting": "Hi, I'm Clara.",
+    "title": "Most of my best features started as someone's complaint.",
+    "subtitle": "Software engineer studying Computer Science (Machine Learning) at KU and working as an AI Solutions Consultant at MAP. I build accessible, maintainable products across interfaces, data and AI, the kind I'd want on my own screen. I start by listening and stay until it's deployed.",
     "sendEmail": "Send Email",
     "myResume": "My Resume",
-    "codeName": "Clara",
-    "codeSeeking": "Opportunities to grow"
+    "stackTitle": "Tech Stack",
+    "stack": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "aiMl": "AI & ML",
+      "dataDevops": "Data & DevOps",
+      "aiTools": "AI Dev Tools"
+    }
+  },
+  "Experience": {
+    "title": "Experience",
+    "present": "Present",
+    "map": {
+      "role": "AI Solutions Consultant (Student)",
+      "teaser": "Owns a dashboard end to end, shaped with managers and CTOs.",
+      "description": "I own a dashboard from end to end, from the first design to deployment through a CI/CD pipeline. Throughout development, I meet regularly with managers and CTOs to understand what slows them down, turn that into features, and keep refining the tool with their feedback until it fits how their teams actually work."
+    },
+    "armis": {
+      "role": "AI & Software Engineer",
+      "teaser": "Built AI agents, RAG platforms and chatbots for clients like Amorim.",
+      "description": "I built AI solutions for external clients such as Amorim. That included AI agents with Microsoft Semantic Kernel and Azure to automate their workflows, a multimodal RAG platform for searching and labeling images, video, PDFs and audio, chatbots that safely query client databases, and an OCR and LLM pipeline that turns messy documents into structured data. Internally, I trained a recommendation model to benchmark foundation models against our own datasets."
+    },
+    "pifusion": {
+      "role": "Full Stack Developer",
+      "teaser": "Real-time monitoring interface for industrial machines.",
+      "description": "I led the frontend architecture for an industrial bearing machine interface in React and Next.js. I focused on real-time data visualization and remote monitoring, and tuned rendering and WebSocket connections so the telemetry stayed fast and stable."
+    }
   },
   "Projects": {
     "title": "Selected Projects",

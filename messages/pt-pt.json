@@ -11,6 +11,7 @@
   },
   "Nav": {
     "about": "Sobre",
+    "experience": "Experiência",
     "projects": "Projetos",
     "contact": "Contacto"
   },
@@ -18,12 +19,38 @@
     "copyright": "© 2026 Clara Sousa"
   },
   "Hero": {
-    "title": "A construir software com intenção",
-    "subtitle": "Engenheira de Software com uma licenciatura em Engenharia Informática pela FEUP e um Mestrado em Ciência da Computação (Machine Learning) na Universidade de Copenhaga (UCPH), construo interfaces acessíveis e sustentáveis enquanto aproveito dados e IA para criar produtos mais inteligentes e centrados nas pessoas.",
+    "greeting": "Olá, sou a Clara.",
+    "title": "A maioria das minhas melhores funcionalidades começou como a queixa de alguém.",
+    "subtitle": "Engenheira de software a estudar Ciência da Computação (Machine Learning) na KU e Consultora de Soluções de IA na MAP. Construo produtos acessíveis e sustentáveis entre interfaces, dados e IA, do tipo que eu própria quereria no meu ecrã. Começo por ouvir e fico até estar em produção.",
     "sendEmail": "Enviar Email",
     "myResume": "O Meu CV",
-    "codeName": "Clara",
-    "codeSeeking": "Oportunidades para crescer"
+    "stackTitle": "Stack Tecnológica",
+    "stack": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "aiMl": "IA & ML",
+      "dataDevops": "Dados & DevOps",
+      "aiTools": "Ferramentas de IA"
+    }
+  },
+  "Experience": {
+    "title": "Experiência",
+    "present": "Presente",
+    "map": {
+      "role": "AI Solutions Consultant (Estudante)",
+      "teaser": "Responsável por um dashboard de ponta a ponta, desenhado com gestores e CTOs.",
+      "description": "Sou responsável por um dashboard de ponta a ponta, desde o primeiro design até ao deploy através de um pipeline de CI/CD. Ao longo do desenvolvimento, reúno regularmente com gestores e CTOs para perceber o que os atrasa, transformo isso em funcionalidades e vou refinando a ferramenta com o feedback deles até se ajustar à forma como as equipas realmente trabalham."
+    },
+    "armis": {
+      "role": "AI & Software Engineer",
+      "teaser": "Criei agentes de IA, plataformas RAG e chatbots para clientes como a Amorim.",
+      "description": "Desenvolvi soluções de IA para clientes externos como a Amorim. Isso incluiu agentes de IA com Microsoft Semantic Kernel e Azure para automatizar os seus fluxos de trabalho, uma plataforma RAG multimodal para pesquisar e etiquetar imagens, vídeo, PDFs e áudio, chatbots que consultam com segurança as bases de dados dos clientes e um pipeline de OCR e LLM que transforma documentos desorganizados em dados estruturados. Internamente, treinei um modelo de recomendação para comparar foundation models com os nossos próprios datasets."
+    },
+    "pifusion": {
+      "role": "Full Stack Developer",
+      "teaser": "Interface de monitorização em tempo real para máquinas industriais.",
+      "description": "Liderei a arquitetura de frontend de uma interface para uma máquina industrial de rolamentos, em React e Next.js. Foquei-me na visualização de dados em tempo real e na monitorização remota, e otimizei o rendering e as ligações WebSocket para que a telemetria se mantivesse rápida e estável."
+    }
   },
   "Projects": {
     "title": "Projetos Selecionados",

@@ -45,6 +45,25 @@ export default function Header({
 		<>
 			<div className="mobile-header">
 				<div className="mobile-header__name">{name}</div>
+
+				{/* Desktop: the sections live in the header bar instead of a drawer. */}
+				<nav className="header-nav" aria-label="Sections">
+					<ul className="header-nav__list">
+						{navItems.map((item) => (
+							<li key={item.id}>
+								<a
+									href={`#${item.id}`}
+									className={`header-nav__link${activeSection === item.id ? " active" : ""}`}
+									aria-current={activeSection === item.id ? "location" : undefined}
+									onClick={() => onNavClick(item.id)}
+								>
+									{item.label}
+								</a>
+							</li>
+						))}
+					</ul>
+				</nav>
+
 				<div className="mobile-header__actions">
 					<LanguageSwitcher
 						currentLocale={locale}

@@ -11,6 +11,7 @@
   },
   "Nav": {
     "about": "Über mich",
+    "experience": "Erfahrung",
     "projects": "Projekte",
     "contact": "Kontakt"
   },
@@ -18,12 +19,38 @@
     "copyright": "© 2026 Clara Sousa"
   },
   "Hero": {
-    "title": "Software mit Absicht entwickeln",
-    "subtitle": "Software Engineer mit einem Informatik-Abschluss der FEUP und einem laufenden Master in Informatik (Machine Learning) an der UCPH baue ich zugängliche, wartbare Interfaces und nutze dabei Daten und KI, um intelligentere, menschenzentrierte Produkte zu gestalten.",
+    "greeting": "Hi, ich bin Clara.",
+    "title": "Meine besten Features haben meistens als Beschwerde von jemandem angefangen.",
+    "subtitle": "Softwareentwicklerin, die Informatik (Machine Learning) an der KU studiert und als AI Solutions Consultant bei MAP arbeitet. Ich entwickle barrierefreie, wartbare Produkte an der Schnittstelle von Interfaces, Daten und KI – solche, die ich selbst auf meinem Bildschirm haben möchte. Ich fange mit Zuhören an und bleibe, bis es live ist.",
     "sendEmail": "E-Mail senden",
     "myResume": "Mein Lebenslauf",
-    "codeName": "Clara",
-    "codeSeeking": "Möglichkeiten zum Wachsen"
+    "stackTitle": "Tech-Stack",
+    "stack": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "aiMl": "KI & ML",
+      "dataDevops": "Daten & DevOps",
+      "aiTools": "KI-Tools"
+    }
+  },
+  "Experience": {
+    "title": "Erfahrung",
+    "present": "heute",
+    "map": {
+      "role": "AI Solutions Consultant (Werkstudentin)",
+      "teaser": "Verantwortet ein Dashboard von Anfang bis Ende, gemeinsam mit Managern und CTOs entwickelt.",
+      "description": "Ich verantworte ein Dashboard von Anfang bis Ende, vom ersten Entwurf bis zum Deployment über eine CI/CD-Pipeline. Während der Entwicklung spreche ich regelmäßig mit Managern und CTOs, um zu verstehen, was sie ausbremst, setze das in Features um und verfeinere das Tool mit ihrem Feedback, bis es zur tatsächlichen Arbeitsweise ihrer Teams passt."
+    },
+    "armis": {
+      "role": "AI & Software Engineer",
+      "teaser": "KI-Agenten, RAG-Plattformen und Chatbots für Kunden wie Amorim entwickelt.",
+      "description": "Ich habe KI-Lösungen für externe Kunden wie Amorim entwickelt. Dazu gehörten KI-Agenten mit Microsoft Semantic Kernel und Azure zur Automatisierung ihrer Workflows, eine multimodale RAG-Plattform zum Durchsuchen und Labeln von Bildern, Videos, PDFs und Audio, Chatbots, die Kundendatenbanken sicher abfragen, und eine OCR- und LLM-Pipeline, die unstrukturierte Dokumente in strukturierte Daten verwandelt. Intern habe ich ein Empfehlungsmodell trainiert, um Foundation Models mit unseren eigenen Datensätzen zu vergleichen."
+    },
+    "pifusion": {
+      "role": "Full Stack Developer",
+      "teaser": "Echtzeit-Monitoring-Oberfläche für Industriemaschinen.",
+      "description": "Ich habe die Frontend-Architektur für die Oberfläche einer industriellen Lagermaschine in React und Next.js geleitet. Mein Fokus lag auf Echtzeit-Datenvisualisierung und Fernüberwachung, und ich habe Rendering und WebSocket-Verbindungen so optimiert, dass die Telemetrie schnell und stabil blieb."
+    }
   },
   "Projects": {
     "title": "Ausgewählte Projekte",

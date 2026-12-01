@@ -77,6 +77,7 @@ export default function HomeShell({ children }: HomeShellProps) {
 
 	const navItems: NavItem[] = [
 		{ id: "about", label: t("Nav.about") },
+		{ id: "experience", label: t("Nav.experience") },
 		{ id: "projects", label: t("Nav.projects") },
 		{ id: "contact", label: t("Nav.contact") },
 	];

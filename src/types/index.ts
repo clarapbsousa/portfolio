@@ -1,4 +1,4 @@
-export type SectionId = "about" | "projects" | "contact";
+export type SectionId = "about" | "experience" | "projects" | "contact";
 
 export type NavItem = { id: SectionId; label: string };
 

@@ -245,6 +245,77 @@ html {
   gap: 0.75rem;
 }
 
+/* Desktop section links in the header bar (hidden ≤1024px, where the drawer takes over). */
+.header-nav {
+  margin-left: auto;
+  margin-right: 1.5rem;
+}
+
+.header-nav__list {
+  display: flex;
+  gap: 0.25rem;
+  list-style: none;
+}
+
+.header-nav__link {
+  position: relative;
+  display: block;
+  padding: 0.45rem 0.85rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.header-nav__link::after {
+  content: "";
+  position: absolute;
+  left: 0.85rem;
+  right: 0.85rem;
+  bottom: 0.15rem;
+  height: 2px;
+  background: var(--rust);
+  border-radius: 1px;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.header-nav__link:hover {
+  color: var(--rust);
+  background: rgba(184, 92, 56, 0.08);
+}
+
+.header-nav__link.active {
+  color: var(--rust);
+  font-weight: 600;
+}
+
+.header-nav__link.active::after {
+  transform: scaleX(1);
+}
+
+@media (min-width: 1025px) {
+  .mobile-menu-btn,
+  .sidebar {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .header-nav {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header-nav__link,
+  .header-nav__link::after {
+    transition: none;
+  }
+}
+
 .mobile-menu-btn {
   background: none;
   border: none;
@@ -335,19 +406,25 @@ html {
   padding-top: 6rem;
 }
 
+.hero-greeting {
+  color: var(--rust);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
 .hero h1 {
   font-family: "Source Serif 4", serif;
-  font-size: 3.5rem;
+  font-size: 2.5rem;
   line-height: 1.1;
   margin-bottom: 1.5rem;
   font-weight: 600;
 }
 
 .hero-subtitle {
-  font-size: 1.25rem;
+  font-size: 1.1rem;
   color: var(--text-muted);
-  margin-bottom: 3rem;
-  max-width: 90%;
+  margin-bottom: 2.25rem;
 }
 
 .hero-grid {
@@ -369,14 +446,14 @@ html {
 
 .code-header {
   display: flex;
-  position: fixed;
+  gap: 0.5rem;
   margin-bottom: 1.5rem;
   padding-bottom: 1rem;
   border-bottom: 1px solid var(--border);
 }
 
 .dot {
-  z-index: 200;
+  width: 12px;
   height: 12px;
   border-radius: 50%;
 }
@@ -393,18 +470,97 @@ html {
   background: #a5c5a5;
 }
 
-.code-content {
-  color: var(--text-muted);
-  line-height: 1.8;
+/* Tech stack (inside the hero window) */
+.tech-stack-title {
+  font-family: "Source Serif 4", serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 1.25rem;
 }
 
-.code-keyword {
+.tech-category + .tech-category {
+  margin-top: 1.1rem;
+}
+
+.tech-category-name {
+  font-size: 0.75rem;
+  font-weight: normal;
   color: var(--forest);
-  font-weight: bold;
+  margin-bottom: 0.6rem;
 }
 
-.code-string {
+.tech-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  list-style: none;
+}
+
+.tech-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  outline: none;
+  cursor: default;
+}
+
+.tech-icon {
+  width: 26px;
+  height: 26px;
+  transition: transform 250ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.tech-icon--concept {
   color: var(--rust);
+}
+
+.tech-item:hover .tech-icon,
+.tech-item:focus .tech-icon {
+  transform: scale(1.25);
+}
+
+.tech-label {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  z-index: 5;
+  padding: 0.25rem 0.55rem;
+  border-radius: 6px;
+  background: var(--text);
+  color: var(--bg);
+  font-family: "Libre Franklin", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, 4px);
+  transition:
+    opacity 150ms ease,
+    transform 150ms ease;
+}
+
+.tech-item:hover .tech-label,
+.tech-item:focus .tech-label {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tech-icon,
+  .tech-label {
+    transition: none;
+  }
+
+  .tech-item:hover .tech-icon,
+  .tech-item:focus .tech-icon {
+    transform: none;
+  }
 }
 
 .quick-info {
@@ -481,10 +637,291 @@ html {
   font-size: 0.9rem;
 }
 
+/* Experience: timeline of horizontal rows */
+.timeline {
+  --timeline-gutter: 2.5rem;
+  --timeline-marker: 16px;
+  --timeline-ease: cubic-bezier(0.25, 1, 0.5, 1);
+  --timeline-gap: 1.25rem;
+  /* Vertical centre of a row's logo, where its marker sits. */
+  --timeline-marker-y: calc(1.75rem + 26px);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--timeline-gap);
+  padding-left: var(--timeline-gutter);
+  list-style: none;
+}
+
+.timeline-item {
+  position: relative;
+}
+
+/* The rust line: each item draws the segment from its marker to the next one's. */
+.timeline-item:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  top: var(--timeline-marker-y);
+  left: calc(-1 * var(--timeline-gutter) + (var(--timeline-marker) - 2px) / 2);
+  width: 2px;
+  height: calc(100% + var(--timeline-gap));
+  background: var(--rust);
+}
+
+.timeline-marker {
+  position: absolute;
+  top: calc(var(--timeline-marker-y) - var(--timeline-marker) / 2);
+  left: calc(-1 * var(--timeline-gutter));
+  z-index: 1;
+  width: var(--timeline-marker);
+  height: var(--timeline-marker);
+  border: 2px solid var(--rust);
+  border-radius: 50%;
+  background: var(--bg);
+  transition:
+    background 400ms ease,
+    box-shadow 400ms ease,
+    transform 700ms var(--timeline-ease);
+}
+
+.timeline-item.is-active .timeline-marker {
+  background: var(--rust);
+  box-shadow: 0 0 0 5px rgba(184, 92, 56, 0.2);
+  transform: scale(1.15);
+}
+
+.timeline-row {
+  --timeline-photo: 32%;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  transition: border-color 500ms ease;
+}
+
+.timeline-item.is-active .timeline-row {
+  border-color: var(--sand);
+}
+
+/* Rust edge on the open row, tying it to its timeline dot. */
+.timeline-row::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  width: 3px;
+  background: var(--rust);
+  transform: scaleY(0);
+  transition: transform 700ms var(--timeline-ease);
+}
+
+.timeline-item.is-active .timeline-row::before {
+  transform: scaleY(1);
+}
+
+/* Photo strip on the right, in its real colours; muted while closed. */
+.timeline-media {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: var(--timeline-photo);
+  overflow: hidden;
+  filter: grayscale(0.5) opacity(0.75);
+  transition: filter 500ms ease;
+}
+
+.timeline-item:hover .timeline-media {
+  filter: grayscale(0.25) opacity(0.9);
+}
+
+.timeline-item.is-active .timeline-media {
+  filter: none;
+}
+
+.timeline-image {
+  object-fit: cover;
+  transform: scale(1.06);
+  transition: transform 1000ms ease;
+}
+
+.timeline-item.is-active .timeline-image {
+  transform: scale(1);
+}
+
+.timeline-overlay {
+  position: absolute;
+  inset: 0;
+  /* Blends the photo's left edge into the card. */
+  background: linear-gradient(to right, var(--surface) 0%, rgba(245, 242, 235, 0.85) 12%, rgba(245, 242, 235, 0.35) 32%, rgba(245, 242, 235, 0) 60%);
+}
+
+.timeline-header {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  width: 100%;
+  padding: 1.75rem calc(var(--timeline-photo) + 1.5rem) 1.5rem 1.75rem;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.timeline-item.is-active .timeline-header {
+  cursor: default;
+}
+
+.timeline-header:focus-visible {
+  outline: 2px solid var(--rust);
+  outline-offset: -4px;
+  border-radius: 12px;
+}
+
+.timeline-logo {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  padding: 9px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  overflow: hidden;
+  transform: scale(0.92);
+  transition: transform 700ms var(--timeline-ease);
+}
+
+.timeline-logo.is-dark {
+  padding: 3px;
+  background: #111;
+}
+
+.timeline-logo.is-none {
+  padding: 0;
+  background: transparent;
+}
+
+.timeline-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.timeline-item.is-active .timeline-logo {
+  transform: scale(1);
+}
+
+.timeline-heading {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.timeline-title {
+  font-family: "Source Serif 4", serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.timeline-sub {
+  margin-top: 0.2rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.timeline-sep {
+  margin: 0 0.5rem;
+}
+
+/* Teaser: shown while closed, collapses away when the row opens. */
+.timeline-teaser {
+  display: grid;
+  grid-template-rows: 1fr;
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  transition:
+    grid-template-rows 700ms var(--timeline-ease),
+    margin-top 700ms var(--timeline-ease),
+    opacity 400ms ease;
+}
+
+.timeline-teaser > span {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.timeline-item.is-active .timeline-teaser {
+  grid-template-rows: 0fr;
+  margin-top: 0;
+  opacity: 0;
+}
+
+/* Body: the full description grows open with the same easing as Projects. */
+.timeline-body {
+  position: relative;
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 700ms var(--timeline-ease);
+}
+
+.timeline-item.is-active .timeline-body {
+  grid-template-rows: 1fr;
+}
+
+.timeline-body-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.timeline-body p {
+  padding: 0 calc(var(--timeline-photo) + 1.5rem) 1.75rem calc(1.75rem + 52px + 1.25rem);
+  line-height: 1.7;
+  color: var(--text);
+  opacity: 0;
+  transform: translateY(0.75rem);
+  transition:
+    opacity 500ms ease,
+    transform 500ms ease;
+}
+
+.timeline-item.is-active .timeline-body p {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 200ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline-marker,
+  .timeline-row,
+  .timeline-media,
+  .timeline-image,
+  .timeline-logo,
+  .timeline-teaser,
+  .timeline-body,
+  .timeline-body p {
+    transition: none;
+  }
+}
+
 /* Projects: elastic gallery */
 /* Sections are flex columns, so the container would shrink to its content;
    the gallery's panels have no intrinsic width, so stretch it explicitly. */
-#projects .container {
+#projects .container,
+#experience .container {
   width: 100%;
 }
 
@@ -502,25 +939,28 @@ html {
   border: 1px solid var(--border);
   border-radius: 12px;
   background: var(--forest);
-  filter: brightness(0.55);
-  transition:
-    flex 700ms cubic-bezier(0.25, 1, 0.5, 1),
-    filter 500ms ease;
-}
-
-.elastic-panel:hover {
-  filter: brightness(0.75);
+  transition: flex 700ms cubic-bezier(0.25, 1, 0.5, 1);
 }
 
 .elastic-panel.is-active {
   flex: 4;
-  filter: brightness(1);
   border-color: var(--sand);
 }
 
+/* Dim only the photo of closed panels, so their names stay crisp white. */
 .elastic-media {
   position: absolute;
   inset: 0;
+  filter: brightness(0.55);
+  transition: filter 500ms ease;
+}
+
+.elastic-panel:hover .elastic-media {
+  filter: brightness(0.75);
+}
+
+.elastic-panel.is-active .elastic-media {
+  filter: brightness(1);
 }
 
 .elastic-image {
@@ -537,7 +977,8 @@ html {
   position: absolute;
   inset: 0;
   background: linear-gradient(to top, rgba(26, 26, 26, 0.95) 0%, rgba(26, 26, 26, 0.8) 55%, rgba(26, 26, 26, 0.3) 100%);
-  opacity: 0;
+  /* A light wash on closed panels keeps their names readable over bright photos. */
+  opacity: 0.45;
   transition: opacity 500ms ease;
 }
 
@@ -669,6 +1110,7 @@ html {
 
 @media (prefers-reduced-motion: reduce) {
   .elastic-panel,
+  .elastic-media,
   .elastic-image,
   .elastic-overlay,
   .elastic-label,
@@ -862,6 +1304,54 @@ html {
     height: 720px;
   }
 
+  .timeline {
+    --timeline-gutter: 1.6rem;
+    --timeline-marker: 14px;
+    --timeline-banner: 88px;
+    --timeline-marker-y: calc(var(--timeline-banner) + 1rem + 22px);
+  }
+
+  /* Phones: the photo becomes a banner across the top of the row. */
+  .timeline-media {
+    left: 0;
+    bottom: auto;
+    width: 100%;
+    height: var(--timeline-banner);
+  }
+
+  .timeline-overlay {
+    background: linear-gradient(to bottom, rgba(245, 242, 235, 0) 35%, var(--surface) 92%);
+  }
+
+  .timeline-header {
+    gap: 0.9rem;
+    padding: calc(var(--timeline-banner) + 1rem) 1.1rem 1.1rem;
+  }
+
+  .timeline-logo {
+    width: 44px;
+    height: 44px;
+    padding: 8px;
+  }
+
+  .timeline-title {
+    font-size: 1.25rem;
+  }
+
+  .timeline-sub span {
+    display: block;
+  }
+
+  .timeline-sub .timeline-sep {
+    display: none;
+  }
+
+  .timeline-body p {
+    padding: 0 1.1rem 1.25rem;
+    font-size: 0.92rem;
+  }
+
+
   .elastic-content {
     padding: 1.25rem;
   }
@@ -892,7 +1382,7 @@ html {
   }
 
   .hero h1 {
-    font-size: 2.5rem;
+    font-size: 2.1rem;
   }
 
   .hero-subtitle {
@@ -902,6 +1392,15 @@ html {
 
   .code-window {
     padding: 1.25rem;
+  }
+
+  .tech-icons {
+    gap: 0.6rem;
+  }
+
+  .tech-icon {
+    width: 24px;
+    height: 24px;
   }
 
   .quick-info {

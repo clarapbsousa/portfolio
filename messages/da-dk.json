@@ -18,6 +18,7 @@
   },
   "Hero": {
     "greeting": "Hej, jeg er Clara.",
+    "kicker": "AI-ingeniør & konsulent",
     "title": "De fleste af mine bedste features startede som nogens klage.",
     "subtitle": "Softwareingeniør, der læser Datalogi (Maskinlæring) på KU. Jeg bygger tilgængelige, vedligeholdelsesvenlige produkter på tværs af interfaces, data og AI – den slags, jeg selv ville have på min skærm. Jeg starter med at lytte og bliver, til det er i drift.",
     "linkedin": "LinkedIn",
@@ -27,6 +28,16 @@
       "frontend": "Frontend",
       "backend": "Backend",
       "aiMl": "AI & ML"
+    },
+    "spec": {
+      "roles": "AI-ingeniør · Konsulent · Full Stack",
+      "currentlyLabel": "Lige nu",
+      "currentlyValue": "AI Solutions, MAP",
+      "studyingLabel": "Studerer",
+      "studyingValue": "Datalogi (Maskinlæring), KU",
+      "buildingLabel": "Bygger",
+      "buildingValue": "Agenter · RAG · Dashboards",
+      "city": "København DK"
     }
   },
   "Experience": {
@@ -52,6 +63,7 @@
     "title": "Udvalgte Projekter",
     "viewAll": "Se alle på GitHub →",
     "populiDesc": "En platform til at hjælpe borgere med at finde præcis, struktureret og upartisk information om de politikere, de vælger. Funktioner inkluderer deputetprofiler, lovforslag og en AI-chatassistent for bedre informerede politiske holdninger.",
+    "asgDesc": "Website for en virksomhed, der siden 2003 har bygget, repareret og solgt maskiner til slagterbutikker, pølsemagerier og slagterier, med produktkatalog, serviceydelser og tilbudsforespørgsler.",
     "cherryPickDesc": "Cross-format kulturel anbefalingsplatform. Brugere indtaster en bog, film, serie eller album og modtager kuraterede valg på tværs af medietyper. Hackathon-prototype med et fuldt redesign i gang.",
     "twoAuctionDesc": "Webapplikation der bringer live-auktionsdynamik online, og gør det muligt for brugere at købe og sælge genstande med en sikker, interaktiv oplevelse for bydere og sælgere.",
     "source": "GitHub",

@@ -18,6 +18,7 @@
   },
   "Hero": {
     "greeting": "Hi, ich bin Clara.",
+    "kicker": "KI-Ingenieurin & Beraterin",
     "title": "Meine besten Features haben meistens als Beschwerde von jemandem angefangen.",
     "subtitle": "Softwareentwicklerin, die Informatik (Machine Learning) an der KU studiert . Ich entwickle barrierefreie, wartbare Produkte an der Schnittstelle von Interfaces, Daten und KI – solche, die ich selbst auf meinem Bildschirm haben möchte. Ich fange mit Zuhören an und bleibe, bis es live ist.",
     "linkedin": "LinkedIn",
@@ -27,6 +28,16 @@
       "frontend": "Frontend",
       "backend": "Backend",
       "aiMl": "KI & ML"
+    },
+    "spec": {
+      "roles": "KI-Ingenieurin · Beraterin · Full Stack",
+      "currentlyLabel": "Aktuell",
+      "currentlyValue": "AI Solutions, MAP",
+      "studyingLabel": "Studium",
+      "studyingValue": "Informatik (ML), KU",
+      "buildingLabel": "Entwickle",
+      "buildingValue": "Agenten · RAG · Dashboards",
+      "city": "Kopenhagen DK"
     }
   },
   "Experience": {
@@ -52,6 +63,7 @@
     "title": "Ausgewählte Projekte",
     "viewAll": "Alle auf GitHub ansehen →",
     "populiDesc": "Eine Plattform, die Bürgern hilft, prägnante, strukturierte und unvoreingenommene Informationen über die Politiker zu finden, die sie wählen. Funktionen umfassen Abgeordnetenprofile, Gesetzesvorschläge und einen KI-Chat-Assistenten für besser informierte politische Meinungen.",
+    "asgDesc": "Website für ein Unternehmen, das seit 2003 Maschinen für Metzgereien, Wurstherstellung und Schlachthöfe baut, repariert und verkauft – mit Produktkatalog, Serviceübersicht und Angebotsanfragen.",
     "cherryPickDesc": "Cross-Format-Kultur-Recommendations-Plattform. Nutzer geben ein Buch, einen Film, eine Serie oder ein Album ein und erhalten kuratierte Empfehlungen über alle Medienformate hinweg. Hackathon-Prototyp mit einem vollständigen Redesign in Arbeit.",
     "twoAuctionDesc": "Webanwendung, die Live-Auktionsdynamiken online bringt und es Nutzern ermöglicht, Gegenstände sicher und interaktiv zu kaufen und zu verkaufen.",
     "source": "GitHub",

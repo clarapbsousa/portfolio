@@ -18,6 +18,7 @@
   },
   "Hero": {
     "greeting": "Olá, sou a Clara.",
+    "kicker": "Engenheira de IA & Consultora",
     "title": "A maioria das minhas melhores funcionalidades começou como a queixa de alguém.",
     "subtitle": "Engenheira de software a estudar Ciência da Computação (Machine Learning) na KU. Construo produtos acessíveis e sustentáveis entre interfaces, dados e IA, do tipo que eu própria quereria no meu ecrã. Começo por ouvir e fico até estar em produção.",
     "linkedin": "LinkedIn",
@@ -27,6 +28,16 @@
       "frontend": "Frontend",
       "backend": "Backend",
       "aiMl": "IA & ML"
+    },
+    "spec": {
+      "roles": "Engenheira de IA · Consultora · Full Stack",
+      "currentlyLabel": "Atualmente",
+      "currentlyValue": "AI Solutions, MAP",
+      "studyingLabel": "A estudar",
+      "studyingValue": "Ciência da Computação (ML), KU",
+      "buildingLabel": "A construir",
+      "buildingValue": "Agentes · RAG · Dashboards",
+      "city": "Copenhaga DK"
     }
   },
   "Experience": {
@@ -52,6 +63,7 @@
     "title": "Projetos Selecionados",
     "viewAll": "Ver Todos no GitHub →",
     "populiDesc": "Uma plataforma para ajudar os cidadãos a encontrar informação concisa, estruturada e imparcial sobre os políticos que elegem. Inclui perfis de deputados, propostas legislativas e um assistente de chat com IA para opiniões políticas mais informadas.",
+    "asgDesc": "Website de uma empresa que constrói, repara e vende máquinas para talhos, salsicharias e matadouros desde 2003, com catálogo de produtos, serviços e pedidos de orçamento.",
     "cherryPickDesc": "Plataforma de recomendação cultural multi-formato. Os utilizadores inserem um livro, filme, série ou álbum e recebem sugestões curadas noutros formatos. Protótipo de hackathon com um redesenho completo em progresso.",
     "twoAuctionDesc": "Aplicação web que traz a dinâmica de leilões ao vivo para o mundo digital, permitindo aos utilizadores comprar e vender itens com uma experiência segura e interativa para licitantes e vendedores.",
     "source": "GitHub",

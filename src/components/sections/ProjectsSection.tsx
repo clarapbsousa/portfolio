@@ -1,62 +1,97 @@
 "use client";
 
+import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { ElasticGallery, type ElasticGalleryItem } from "@/components/ui/elastic-gallery";
 
-// Placeholder photos from Unsplash; swap for project screenshots when available.
-const unsplash = (id: string) =>
-    `https://images.unsplash.com/${id}?auto=format&fit=crop&w=1400&q=80`;
+type Project = {
+    id: string;
+    title: string;
+    description: string;
+    links: { label: string; href: string }[];
+    /** Path under /public. Without one, a neutral placeholder frame is shown. */
+    image?: string;
+    size: "large" | "side" | "small";
+};
 
 export default function ProjectsSection() {
     const t = useTranslations("Projects");
 
-    const projects: ElasticGalleryItem[] = [
+    const projects: Project[] = [
         {
             id: "populi",
             title: "Populi",
             description: t("populiDesc"),
-            tags: ["TypeScript", "Next.js", "React", "Python"],
             links: [
                 { label: t("website"), href: "https://populi.henriquesf.me/" },
                 { label: t("source"), href: "https://github.com/Populi-Org/populi" },
             ],
-            image: { src: unsplash("photo-1529107386315-e1a2ed48a620") },
+            size: "large",
+        },
+        {
+            id: "asg",
+            title: "António Sousa Gonçalves",
+            description: t("asgDesc"),
+            links: [{ label: t("website"), href: "https://antoniosousagoncalves.com" }],
+            size: "side",
         },
         {
             id: "cherrypick",
             title: "CherryPick",
             description: t("cherryPickDesc"),
-            tags: ["TypeScript", "React", "Node.js", "Appwrite"],
-            links: [
-                { label: t("source"), href: "https://github.com/HenriqueSFernandes/CherryPick" },
-            ],
-            image: { src: unsplash("photo-1489599849927-2ee91cede3ba") },
+            links: [{ label: t("source"), href: "https://github.com/HenriqueSFernandes/CherryPick" }],
+            size: "small",
         },
         {
             id: "2auction",
             title: "2Auction",
             description: t("twoAuctionDesc"),
-            tags: ["PHP", "Laravel", "Blade", "PostgreSQL"],
-            links: [
-                { label: t("source"), href: "https://github.com/clarapbsousa/2Auction" },
-            ],
-            image: { src: unsplash("photo-1460925895917-afdab827c52f") },
+            links: [{ label: t("source"), href: "https://github.com/clarapbsousa/2Auction" }],
+            size: "small",
         },
     ];
 
     return (
         <section id="projects">
-            <div className="container">
+            <div className="container container--wide">
                 <div className="section-header">
-                    <h2 className="section-title">
-                        {t("title")}
-                    </h2>
-                    <a href="https://github.com/clarapbsousa" className="section-link">
+                    <h2 className="section-title">{t("title")}</h2>
+                    <a href="https://github.com/clarapbsousa" className="text-link">
                         {t("viewAll")}
                     </a>
                 </div>
 
-                <ElasticGallery items={projects} defaultActiveId="populi" ariaLabel={t("title")} />
+                <div className="projects">
+                    {projects.map((project) => (
+                        <figure className={`project project--${project.size}`} key={project.id}>
+                            <div className="project-media">
+                                {project.image ? (
+                                    <Image src={project.image} alt="" fill unoptimized className="project-image" />
+                                ) : (
+                                    <span className="project-placeholder" aria-hidden="true">
+                                        {project.title}
+                                    </span>
+                                )}
+                            </div>
+                            <figcaption className="project-caption">
+                                <h3 className="project-title">{project.title}</h3>
+                                <p className="project-desc">{project.description}</p>
+                                <div className="project-links">
+                                    {project.links.map((link) => (
+                                        <a
+                                            key={link.href}
+                                            href={link.href}
+                                            className="text-link"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                        >
+                                            {link.label}
+                                        </a>
+                                    ))}
+                                </div>
+                            </figcaption>
+                        </figure>
+                    ))}
+                </div>
             </div>
         </section>
     );

@@ -18,6 +18,7 @@
   },
   "Hero": {
     "greeting": "Hi, I'm Clara.",
+    "kicker": "AI Engineer & Consultant",
     "title": "Most of my best features started as someone's complaint.",
     "subtitle": "Software engineer studying Computer Science (Machine Learning) at KU. I build accessible, maintainable products across interfaces, data and AI, the kind I'd want on my own screen. I start by listening and stay until it's deployed.",
     "linkedin": "LinkedIn",
@@ -27,6 +28,16 @@
       "frontend": "Frontend",
       "backend": "Backend",
       "aiMl": "AI & ML"
+    },
+    "spec": {
+      "roles": "AI Engineer · Consultant · Full Stack",
+      "currentlyLabel": "Currently",
+      "currentlyValue": "AI Solutions, MAP",
+      "studyingLabel": "Studying",
+      "studyingValue": "CS (Machine Learning), KU",
+      "buildingLabel": "Building",
+      "buildingValue": "Agents · RAG · Dashboards",
+      "city": "Copenhagen DK"
     }
   },
   "Experience": {
@@ -52,6 +63,7 @@
     "title": "Selected Projects",
     "viewAll": "View All on GitHub →",
     "populiDesc": "A platform to help citizens find concise, structured, and unbiased information about the politicians they elect. Features include deputy profiles, legislative proposals, and an AI chat assistant for better-informed political opinions.",
+    "asgDesc": "Website for a company that has built, repaired and sold machines for butchers, sausage makers and slaughterhouses since 2003, with a product catalogue, services and quote requests.",
     "cherryPickDesc": "Cross-format cultural recommendation platform. Users input a book, movie, show, or album and receive curated picks across media types. Hackathon prototype with a full redesign in progress.",
     "twoAuctionDesc": "Web application that brings live auction dynamics online, enabling users to buy and sell items with a secure, interactive experience for bidders and sellers.",
     "source": "GitHub",

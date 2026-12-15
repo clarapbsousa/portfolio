@@ -804,19 +804,8 @@ html {
   font-size: 2.1rem;
 }
 
-/* Wide screens: title and description on the left, spec rows on the right. */
-@media (min-width: 901px) {
-  .folder-body {
-    display: grid;
-    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-    column-gap: 3.5rem;
-    align-items: end;
-    padding: 2.75rem 2.75rem 1rem;
-  }
-
-  .folder-body .card-specs {
-    padding-top: 0;
-  }
+.folder-body {
+  padding: 2.75rem 2.75rem 1rem;
 }
 
 /* Contact */
@@ -985,9 +974,18 @@ html {
 
   .folder-tab {
     width: calc(25% - 0.25rem);
-    padding: 0 0.45rem;
+    padding: 0.3rem 0.45rem;
     font-size: 0.6rem;
     letter-spacing: 0.03em;
+    /* Long names wrap to two lines instead of being cut off; the tab grows upwards. */
+    display: flex;
+    align-items: center;
+    height: auto;
+    min-height: var(--tab-h);
+    white-space: normal;
+    line-height: 1.15;
+    /* Wrap only between words: single-word names (CherryPick) stay whole. */
+    overflow-wrap: normal;
   }
 
   .contact h2 {

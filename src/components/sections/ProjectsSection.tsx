@@ -32,7 +32,7 @@ export default function ProjectsSection() {
         },
         {
             id: "asg",
-            tab: "ASG",
+            tab: "António Sousa Gonçalves",
             title: "António Sousa Gonçalves",
             description: t("asgDesc"),
             links: [{ label: t("website"), href: "https://antoniosousagoncalves.com" }],

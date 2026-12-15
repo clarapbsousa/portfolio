@@ -72,6 +72,8 @@
     "viewAll": "View All on GitHub →",
     "populiDesc": "A platform to help citizens find concise, structured, and unbiased information about the politicians they elect. Features include deputy profiles, legislative proposals, and an AI chat assistant for better-informed political opinions.",
     "asgDesc": "Website for a company that has built, repaired and sold machines for butchers, sausage makers and slaughterhouses since 2003, with a product catalogue, services and quote requests.",
+    "portfolioTitle": "Portfolio",
+    "portfolioDesc": "The site you're on. Designed and built from scratch: a spec-sheet hero, translations in four languages, and attention to accessibility and performance.",
     "cherryPickDesc": "Cross-format cultural recommendation platform. Users input a book, movie, show, or album and receive curated picks across media types. Hackathon prototype with a full redesign in progress.",
     "twoAuctionDesc": "Web application that brings live auction dynamics online, enabling users to buy and sell items with a secure, interactive experience for bidders and sellers.",
     "source": "GitHub",

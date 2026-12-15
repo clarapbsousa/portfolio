@@ -39,20 +39,23 @@ export default function ProjectsSection() {
             links: [{ label: t("website"), href: "https://antoniosousagoncalves.com" }],
         },
         {
+            id: "portfolio",
+            tab: t("portfolioTitle"),
+            title: t("portfolioTitle"),
+            description: t("portfolioDesc"),
+            stack: ["Next.js", "React", "TypeScript", "next-intl", "Cloudflare Pages"],
+            links: [
+                { label: t("website"), href: "https://clarasousa.com" },
+                { label: t("source"), href: "https://github.com/clarapbsousa/portfolio" },
+            ],
+        },
+        {
             id: "cherrypick",
             tab: "CherryPick",
             title: "CherryPick",
             description: t("cherryPickDesc"),
             stack: ["TypeScript", "React", "Node.js", "Appwrite"],
             links: [{ label: t("source"), href: "https://github.com/HenriqueSFernandes/CherryPick" }],
-        },
-        {
-            id: "2auction",
-            tab: "2Auction",
-            title: "2Auction",
-            description: t("twoAuctionDesc"),
-            stack: ["PHP", "Laravel", "Blade", "PostgreSQL"],
-            links: [{ label: t("source"), href: "https://github.com/clarapbsousa/2Auction" }],
         },
     ];
 

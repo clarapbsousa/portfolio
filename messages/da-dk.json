@@ -51,8 +51,8 @@
     "map": {
       "role": "AI Solutions Consultant (Student)",
       "teaser": "Designede, byggede og leverede et dashboard, som ledere og CTO'er bruger, plus en række mindre værktøjer.",
-      "description": "Jeg designer, bygger og deployer et dashboard fra start til slut, fra den første skitse til produktion gennem en CI/CD-pipeline. Jeg holder løbende sessioner med ledere og CTO'er, omsætter det, der bremser deres teams, til features og leverer forbedringer, indtil værktøjet passer til, hvordan de faktisk arbejder. Ved siden af har jeg også bygget flere mindre værktøjer.",
-      "focus": "Dashboard · CI/CD · Interessenter"
+      "description": "Jeg hjælper ikke-tekniske teams med at gøre AI til noget, de rent faktisk bruger. Jeg har bygget værktøjer fra start til slut, fra den første skitse til produktion, inklusive API-integrationer og en CI/CD-pipeline. Meget af arbejdet foregik omkring koden: at tale med de mennesker, der skulle bruge dem, forklare i et klart sprog, hvad der var muligt, demonstrere tidlige versioner og justere ud fra deres feedback. Nu bruger jeg samme tilgang til AI enablement: Jeg finder ud af, hvor AI kan tage reelt arbejde fra et team, og bygger skræddersyede Claude-workflows omkring den måde, teamet allerede arbejder på.",
+      "focus": "AI enablement · CI/CD · Interessenter"
     },
     "armis": {
       "role": "AI & Software Engineer",

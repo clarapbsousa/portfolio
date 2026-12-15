@@ -51,8 +51,8 @@
     "map": {
       "role": "AI Solutions Consultant (Werkstudentin)",
       "teaser": "Ein Dashboard für Manager und CTOs entworfen, gebaut und ausgeliefert – dazu mehrere kleinere Tools.",
-      "description": "Ich entwerfe, entwickle und deploye ein Dashboard von Anfang bis Ende, von der ersten Skizze bis in die Produktion über eine CI/CD-Pipeline. In regelmäßigen Sessions mit Managern und CTOs mache ich aus dem, was ihre Teams ausbremst, Features und liefere Verbesserungen aus, bis das Tool zu ihrer tatsächlichen Arbeitsweise passt. Daneben habe ich auch mehrere kleinere Tools gebaut.",
-      "focus": "Dashboard · CI/CD · Stakeholder"
+      "description": "Ich helfe nicht-technischen Teams, KI zu etwas zu machen, das sie wirklich nutzen. Ich habe Tools von Anfang bis Ende gebaut, von der ersten Skizze bis in die Produktion, inklusive API-Integrationen und einer CI/CD-Pipeline. Ein Großteil der Arbeit passierte rund um den Code: mit den Menschen sprechen, die sie nutzen würden, verständlich erklären, was möglich ist, frühe Versionen vorführen und auf Basis ihres Feedbacks nachjustieren. Denselben Ansatz verfolge ich jetzt beim AI Enablement: Ich finde heraus, wo KI einem Team echte Arbeit abnehmen kann, und baue individuelle Claude-Workflows rund um seine bestehende Arbeitsweise.",
+      "focus": "AI Enablement · CI/CD · Stakeholder"
     },
     "armis": {
       "role": "AI & Software Engineer",

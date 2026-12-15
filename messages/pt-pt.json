@@ -51,8 +51,8 @@
     "map": {
       "role": "AI Solutions Consultant (Estudante)",
       "teaser": "Desenhei, construí e lancei um dashboard usado por gestores e CTOs, além de várias ferramentas mais pequenas.",
-      "description": "Desenho, construo e faço o deploy de um dashboard de ponta a ponta, do primeiro esboço até produção através de um pipeline de CI/CD. Faço sessões regulares com gestores e CTOs, transformo o que atrasa as equipas deles em funcionalidades e lanço melhorias até a ferramenta se ajustar à forma como realmente trabalham. Paralelamente, construí também várias ferramentas mais pequenas.",
-      "focus": "Dashboard · CI/CD · Stakeholders"
+      "description": "Ajudo equipas não técnicas a transformar a IA em algo que realmente usam. Construí ferramentas de ponta a ponta, do primeiro esboço até produção, incluindo integrações com APIs e um pipeline de CI/CD. Grande parte desse trabalho aconteceu à volta do código: falar com as pessoas que as iam usar, explicar em linguagem simples o que era possível, mostrar versões iniciais e ajustar com base no feedback delas. Hoje aplico a mesma abordagem ao AI enablement: identifico onde a IA pode tirar trabalho real das mãos de uma equipa e construo workflows personalizados com Claude à volta da forma como já trabalham.",
+      "focus": "AI enablement · CI/CD · Stakeholders"
     },
     "armis": {
       "role": "AI & Software Engineer",

@@ -51,8 +51,8 @@
     "map": {
       "role": "AI Solutions Consultant (Student)",
       "teaser": "Designed, built and shipped a dashboard used by managers and CTOs, plus a set of smaller tools.",
-      "description": "I design, build and deploy a dashboard end to end, from the first sketch to production through a CI/CD pipeline. I run regular sessions with managers and CTOs, turn what slows their teams down into features, and ship improvements until the tool fits how they actually work. Alongside it, I've built several smaller tools as well.",
-      "focus": "Dashboard · CI/CD · Stakeholders"
+      "description": "I help non-technical teams turn AI into something they actually use. I've built tools end to end, from the first sketch to production, including API integrations and a CI/CD pipeline. Much of that work happened around the code: talking to the people who would use them, explaining in plain language what was possible, demoing early versions and adjusting based on their feedback. I now bring the same approach to AI enablement, finding where AI can take real work off a team's plate and building custom Claude workflows around how they already work.",
+      "focus": "AI enablement · CI/CD · Stakeholders"
     },
     "armis": {
       "role": "AI & Software Engineer",

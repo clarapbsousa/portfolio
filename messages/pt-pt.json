@@ -45,20 +45,26 @@
   "Experience": {
     "title": "Experiência",
     "present": "Presente",
+    "roleLabel": "Função",
+    "periodLabel": "Período",
+    "focusLabel": "Foco",
     "map": {
       "role": "AI Solutions Consultant (Estudante)",
       "teaser": "Desenhei, construí e lancei um dashboard usado por gestores e CTOs, além de várias ferramentas mais pequenas.",
-      "description": "Desenho, construo e faço o deploy de um dashboard de ponta a ponta, do primeiro esboço até produção através de um pipeline de CI/CD. Faço sessões regulares com gestores e CTOs, transformo o que atrasa as equipas deles em funcionalidades e lanço melhorias até a ferramenta se ajustar à forma como realmente trabalham. Paralelamente, construí também várias ferramentas mais pequenas."
+      "description": "Desenho, construo e faço o deploy de um dashboard de ponta a ponta, do primeiro esboço até produção através de um pipeline de CI/CD. Faço sessões regulares com gestores e CTOs, transformo o que atrasa as equipas deles em funcionalidades e lanço melhorias até a ferramenta se ajustar à forma como realmente trabalham. Paralelamente, construí também várias ferramentas mais pequenas.",
+      "focus": "Dashboard · CI/CD · Stakeholders"
     },
     "armis": {
       "role": "AI & Software Engineer",
       "teaser": "Criei agentes de IA, plataformas RAG e chatbots para clientes como a Amorim.",
-      "description": "Desenvolvi soluções de IA para clientes externos como a Amorim. Isso incluiu agentes de IA com Microsoft Semantic Kernel e Azure para automatizar os seus fluxos de trabalho, uma plataforma RAG multimodal para pesquisar e etiquetar imagens, vídeo, PDFs e áudio, chatbots que consultam com segurança as bases de dados dos clientes e um pipeline de OCR e LLM que transforma documentos desorganizados em dados estruturados. Internamente, treinei um modelo de recomendação para comparar foundation models com os nossos próprios datasets."
+      "description": "Desenvolvi soluções de IA para clientes externos como a Amorim. Isso incluiu agentes de IA com Microsoft Semantic Kernel e Azure para automatizar os seus fluxos de trabalho, uma plataforma RAG multimodal para pesquisar e etiquetar imagens, vídeo, PDFs e áudio, chatbots que consultam com segurança as bases de dados dos clientes e um pipeline de OCR e LLM que transforma documentos desorganizados em dados estruturados. Internamente, treinei um modelo de recomendação para comparar foundation models com os nossos próprios datasets.",
+      "focus": "Agentes de IA · RAG · OCR · Azure"
     },
     "pifusion": {
       "role": "Full Stack Developer",
       "teaser": "Interface de monitorização em tempo real para máquinas industriais.",
-      "description": "Liderei a arquitetura de frontend de uma interface para uma máquina industrial de rolamentos, em React e Next.js. Foquei-me na visualização de dados em tempo real e na monitorização remota, e otimizei o rendering e as ligações WebSocket para que a telemetria se mantivesse rápida e estável."
+      "description": "Liderei a arquitetura de frontend de uma interface para uma máquina industrial de rolamentos, em React e Next.js. Foquei-me na visualização de dados em tempo real e na monitorização remota, e otimizei o rendering e as ligações WebSocket para que a telemetria se mantivesse rápida e estável.",
+      "focus": "React · Next.js · WebSockets"
     }
   },
   "Projects": {

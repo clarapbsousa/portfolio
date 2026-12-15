@@ -45,20 +45,26 @@
   "Experience": {
     "title": "Erfaring",
     "present": "nu",
+    "roleLabel": "Rolle",
+    "periodLabel": "Periode",
+    "focusLabel": "Fokus",
     "map": {
       "role": "AI Solutions Consultant (Student)",
       "teaser": "Designede, byggede og leverede et dashboard, som ledere og CTO'er bruger, plus en række mindre værktøjer.",
-      "description": "Jeg designer, bygger og deployer et dashboard fra start til slut, fra den første skitse til produktion gennem en CI/CD-pipeline. Jeg holder løbende sessioner med ledere og CTO'er, omsætter det, der bremser deres teams, til features og leverer forbedringer, indtil værktøjet passer til, hvordan de faktisk arbejder. Ved siden af har jeg også bygget flere mindre værktøjer."
+      "description": "Jeg designer, bygger og deployer et dashboard fra start til slut, fra den første skitse til produktion gennem en CI/CD-pipeline. Jeg holder løbende sessioner med ledere og CTO'er, omsætter det, der bremser deres teams, til features og leverer forbedringer, indtil værktøjet passer til, hvordan de faktisk arbejder. Ved siden af har jeg også bygget flere mindre værktøjer.",
+      "focus": "Dashboard · CI/CD · Interessenter"
     },
     "armis": {
       "role": "AI & Software Engineer",
       "teaser": "Byggede AI-agenter, RAG-platforme og chatbots til kunder som Amorim.",
-      "description": "Jeg byggede AI-løsninger til eksterne kunder som Amorim. Det omfattede AI-agenter med Microsoft Semantic Kernel og Azure til at automatisere deres arbejdsgange, en multimodal RAG-platform til at søge i og mærke billeder, video, PDF'er og lyd, chatbots, der sikkert forespørger kundernes databaser, og en OCR- og LLM-pipeline, der omdanner rodede dokumenter til strukturerede data. Internt trænede jeg en anbefalingsmodel til at benchmarke foundation models mod vores egne datasæt."
+      "description": "Jeg byggede AI-løsninger til eksterne kunder som Amorim. Det omfattede AI-agenter med Microsoft Semantic Kernel og Azure til at automatisere deres arbejdsgange, en multimodal RAG-platform til at søge i og mærke billeder, video, PDF'er og lyd, chatbots, der sikkert forespørger kundernes databaser, og en OCR- og LLM-pipeline, der omdanner rodede dokumenter til strukturerede data. Internt trænede jeg en anbefalingsmodel til at benchmarke foundation models mod vores egne datasæt.",
+      "focus": "AI-agenter · RAG · OCR · Azure"
     },
     "pifusion": {
       "role": "Full Stack Developer",
       "teaser": "Realtidsovervågning til industrimaskiner.",
-      "description": "Jeg ledte frontend-arkitekturen for en grænseflade til en industriel lejemaskine i React og Next.js. Jeg fokuserede på realtidsdatavisualisering og fjernovervågning og finjusterede rendering og WebSocket-forbindelser, så telemetrien forblev hurtig og stabil."
+      "description": "Jeg ledte frontend-arkitekturen for en grænseflade til en industriel lejemaskine i React og Next.js. Jeg fokuserede på realtidsdatavisualisering og fjernovervågning og finjusterede rendering og WebSocket-forbindelser, så telemetrien forblev hurtig og stabil.",
+      "focus": "React · Next.js · WebSockets"
     }
   },
   "Projects": {

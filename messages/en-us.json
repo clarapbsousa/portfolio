@@ -45,20 +45,26 @@
   "Experience": {
     "title": "Experience",
     "present": "Present",
+    "roleLabel": "Role",
+    "periodLabel": "Period",
+    "focusLabel": "Focus",
     "map": {
       "role": "AI Solutions Consultant (Student)",
       "teaser": "Designed, built and shipped a dashboard used by managers and CTOs, plus a set of smaller tools.",
-      "description": "I design, build and deploy a dashboard end to end, from the first sketch to production through a CI/CD pipeline. I run regular sessions with managers and CTOs, turn what slows their teams down into features, and ship improvements until the tool fits how they actually work. Alongside it, I've built several smaller tools as well."
+      "description": "I design, build and deploy a dashboard end to end, from the first sketch to production through a CI/CD pipeline. I run regular sessions with managers and CTOs, turn what slows their teams down into features, and ship improvements until the tool fits how they actually work. Alongside it, I've built several smaller tools as well.",
+      "focus": "Dashboard · CI/CD · Stakeholders"
     },
     "armis": {
       "role": "AI & Software Engineer",
       "teaser": "Built AI agents, RAG platforms and chatbots for clients like Amorim.",
-      "description": "I built AI solutions for external clients such as Amorim. That included AI agents with Microsoft Semantic Kernel and Azure to automate their workflows, a multimodal RAG platform for searching and labeling images, video, PDFs and audio, chatbots that safely query client databases, and an OCR and LLM pipeline that turns messy documents into structured data. Internally, I trained a recommendation model to benchmark foundation models against our own datasets."
+      "description": "I built AI solutions for external clients such as Amorim. That included AI agents with Microsoft Semantic Kernel and Azure to automate their workflows, a multimodal RAG platform for searching and labeling images, video, PDFs and audio, chatbots that safely query client databases, and an OCR and LLM pipeline that turns messy documents into structured data. Internally, I trained a recommendation model to benchmark foundation models against our own datasets.",
+      "focus": "AI agents · RAG · OCR · Azure"
     },
     "pifusion": {
       "role": "Full Stack Developer",
       "teaser": "Real-time monitoring interface for industrial machines.",
-      "description": "I led the frontend architecture for an industrial bearing machine interface in React and Next.js. I focused on real-time data visualization and remote monitoring, and tuned rendering and WebSocket connections so the telemetry stayed fast and stable."
+      "description": "I led the frontend architecture for an industrial bearing machine interface in React and Next.js. I focused on real-time data visualization and remote monitoring, and tuned rendering and WebSocket connections so the telemetry stayed fast and stable.",
+      "focus": "React · Next.js · WebSockets"
     }
   },
   "Projects": {

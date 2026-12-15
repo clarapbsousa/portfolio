@@ -45,20 +45,26 @@
   "Experience": {
     "title": "Erfahrung",
     "present": "heute",
+    "roleLabel": "Rolle",
+    "periodLabel": "Zeitraum",
+    "focusLabel": "Fokus",
     "map": {
       "role": "AI Solutions Consultant (Werkstudentin)",
       "teaser": "Ein Dashboard für Manager und CTOs entworfen, gebaut und ausgeliefert – dazu mehrere kleinere Tools.",
-      "description": "Ich entwerfe, entwickle und deploye ein Dashboard von Anfang bis Ende, von der ersten Skizze bis in die Produktion über eine CI/CD-Pipeline. In regelmäßigen Sessions mit Managern und CTOs mache ich aus dem, was ihre Teams ausbremst, Features und liefere Verbesserungen aus, bis das Tool zu ihrer tatsächlichen Arbeitsweise passt. Daneben habe ich auch mehrere kleinere Tools gebaut."
+      "description": "Ich entwerfe, entwickle und deploye ein Dashboard von Anfang bis Ende, von der ersten Skizze bis in die Produktion über eine CI/CD-Pipeline. In regelmäßigen Sessions mit Managern und CTOs mache ich aus dem, was ihre Teams ausbremst, Features und liefere Verbesserungen aus, bis das Tool zu ihrer tatsächlichen Arbeitsweise passt. Daneben habe ich auch mehrere kleinere Tools gebaut.",
+      "focus": "Dashboard · CI/CD · Stakeholder"
     },
     "armis": {
       "role": "AI & Software Engineer",
       "teaser": "KI-Agenten, RAG-Plattformen und Chatbots für Kunden wie Amorim entwickelt.",
-      "description": "Ich habe KI-Lösungen für externe Kunden wie Amorim entwickelt. Dazu gehörten KI-Agenten mit Microsoft Semantic Kernel und Azure zur Automatisierung ihrer Workflows, eine multimodale RAG-Plattform zum Durchsuchen und Labeln von Bildern, Videos, PDFs und Audio, Chatbots, die Kundendatenbanken sicher abfragen, und eine OCR- und LLM-Pipeline, die unstrukturierte Dokumente in strukturierte Daten verwandelt. Intern habe ich ein Empfehlungsmodell trainiert, um Foundation Models mit unseren eigenen Datensätzen zu vergleichen."
+      "description": "Ich habe KI-Lösungen für externe Kunden wie Amorim entwickelt. Dazu gehörten KI-Agenten mit Microsoft Semantic Kernel und Azure zur Automatisierung ihrer Workflows, eine multimodale RAG-Plattform zum Durchsuchen und Labeln von Bildern, Videos, PDFs und Audio, Chatbots, die Kundendatenbanken sicher abfragen, und eine OCR- und LLM-Pipeline, die unstrukturierte Dokumente in strukturierte Daten verwandelt. Intern habe ich ein Empfehlungsmodell trainiert, um Foundation Models mit unseren eigenen Datensätzen zu vergleichen.",
+      "focus": "KI-Agenten · RAG · OCR · Azure"
     },
     "pifusion": {
       "role": "Full Stack Developer",
       "teaser": "Echtzeit-Monitoring-Oberfläche für Industriemaschinen.",
-      "description": "Ich habe die Frontend-Architektur für die Oberfläche einer industriellen Lagermaschine in React und Next.js geleitet. Mein Fokus lag auf Echtzeit-Datenvisualisierung und Fernüberwachung, und ich habe Rendering und WebSocket-Verbindungen so optimiert, dass die Telemetrie schnell und stabil blieb."
+      "description": "Ich habe die Frontend-Architektur für die Oberfläche einer industriellen Lagermaschine in React und Next.js geleitet. Mein Fokus lag auf Echtzeit-Datenvisualisierung und Fernüberwachung, und ich habe Rendering und WebSocket-Verbindungen so optimiert, dass die Telemetrie schnell und stabil blieb.",
+      "focus": "React · Next.js · WebSockets"
     }
   },
   "Projects": {

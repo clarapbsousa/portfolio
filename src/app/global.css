@@ -704,6 +704,8 @@ html {
 .exp-card--armis {
   grid-column: 8 / -1;
   grid-row: 1 / span 2;
+  /* Only as tall as its own content, not stretched to the left column. */
+  align-self: start;
 }
 
 /* Projects: stacked file folders. Only the tabs of the folders behind peek out. */
@@ -734,8 +736,10 @@ html {
   position: absolute;
   /* Overlaps the body's top border by 1px so the open tab joins its folder seamlessly. */
   bottom: calc(100% - 1px);
+  /* Each tab fills its quarter, so together they span (almost) the full width. */
   left: calc(var(--i) * 25%);
-  max-width: calc(25% - 0.5rem);
+  width: calc(25% - 0.5rem);
+  text-align: left;
   height: var(--tab-h);
   padding: 0 1.25rem;
   border: 1px solid var(--border);
@@ -980,7 +984,7 @@ html {
   }
 
   .folder-tab {
-    max-width: calc(25% - 0.25rem);
+    width: calc(25% - 0.25rem);
     padding: 0 0.45rem;
     font-size: 0.6rem;
     letter-spacing: 0.03em;

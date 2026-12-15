@@ -35,6 +35,7 @@ export default function ProjectsSection() {
             tab: "António Sousa Gonçalves",
             title: "António Sousa Gonçalves",
             description: t("asgDesc"),
+            stack: ["React", "Vite", "Tailwind CSS", "Cloudflare Workers", "Resend"],
             links: [{ label: t("website"), href: "https://antoniosousagoncalves.com" }],
         },
         {

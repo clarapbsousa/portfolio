@@ -4,7 +4,7 @@
     "closeNavigation": "Luk navigation",
     "github": "GitHub",
     "linkedin": "LinkedIn",
-    "roleLineOne": "Kandidat i Datalogi @ UCPH",
+    "roleLineOne": "Kandidat i Computer Science @ UCPH",
     "roleLineTwo": "Software Engineer · Dimitteret fra FEUP"
   },
   "Nav": {
@@ -18,9 +18,9 @@
   },
   "Hero": {
     "greeting": "Hej, jeg er Clara.",
-    "kicker": "AI- & softwareingeniør",
+    "kicker": "AI & Software Engineer",
     "title": "De fleste af mine bedste features startede som nogens klage.",
-    "subtitle": "AI- og softwareingeniør, der læser Datalogi (Maskinlæring) på KU. Jeg bygger tilgængelige, vedligeholdelsesvenlige produkter på tværs af interfaces, data og AI – den slags, jeg selv ville have på min skærm. Jeg starter med at lytte og bliver, til det er i drift.",
+    "subtitle": "AI & Software Engineer, der læser Computer Science (Maskinlæring) på KU. Jeg bygger tilgængelige, vedligeholdelsesvenlige produkter på tværs af interfaces, data og AI – den slags, jeg selv ville have på min skærm. Jeg starter med at lytte og bliver, til det er i drift.",
     "linkedin": "LinkedIn",
     "email": "E-mail",
     "resume": "CV",
@@ -34,11 +34,11 @@
       "currentlyLabel": "Lige nu",
       "currentlyValue": "AI Solutions, MAP",
       "studyingLabel": "Studerer",
-      "studyingValue": "Datalogi (specialisering i maskinlæring), KU",
+      "studyingValue": "Computer Science (specialisering i maskinlæring), KU",
       "buildingLabel": "Bygger",
-      "buildingValue": "Agenter · RAG · Dashboards",
+      "buildingValue": "Agents · RAG · Dashboards",
       "enjoysLabel": "Kan lide",
-      "enjoysValue": "Produkt · Mennesker · Levering",
+      "enjoysValue": "Produkt · Mennesker · Shipping",
       "city": "København DK"
     }
   },
@@ -58,7 +58,7 @@
       "role": "AI & Software Engineer",
       "teaser": "Byggede AI-agenter, RAG-platforme og chatbots til kunder som Amorim.",
       "description": "Jeg byggede AI-løsninger til eksterne kunder som Amorim. Det omfattede AI-agenter med Microsoft Semantic Kernel og Azure til at automatisere deres arbejdsgange, en multimodal RAG-platform til at søge i og mærke billeder, video, PDF'er og lyd, chatbots, der sikkert forespørger kundernes databaser, og en OCR- og LLM-pipeline, der omdanner rodede dokumenter til strukturerede data. Internt trænede jeg en anbefalingsmodel til at benchmarke foundation models mod vores egne datasæt.",
-      "focus": "AI-agenter · RAG · OCR · Azure"
+      "focus": "AI agents · RAG · OCR · Azure"
     },
     "pifusion": {
       "role": "Full Stack Developer",

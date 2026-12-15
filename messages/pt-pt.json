@@ -4,7 +4,7 @@
     "closeNavigation": "Fechar navegação",
     "github": "GitHub",
     "linkedin": "LinkedIn",
-    "roleLineOne": "Mestrado em Ciência da Computação @ UCPH",
+    "roleLineOne": "Mestrado em Computer Science @ UCPH",
     "roleLineTwo": "Engenheira de Software · Licenciada FEUP"
   },
   "Nav": {
@@ -18,9 +18,9 @@
   },
   "Hero": {
     "greeting": "Olá, sou a Clara.",
-    "kicker": "Engenheira de IA e de Software",
+    "kicker": "AI & Software Engineer",
     "title": "A maioria das minhas melhores funcionalidades começou como a queixa de alguém.",
-    "subtitle": "Engenheira de IA e de software a estudar Ciência da Computação (Machine Learning) na KU. Construo produtos acessíveis e sustentáveis entre interfaces, dados e IA, do tipo que eu própria quereria no meu ecrã. Começo por ouvir e fico até estar em produção.",
+    "subtitle": "AI & Software Engineer a estudar Computer Science (Machine Learning) na KU. Construo produtos acessíveis e sustentáveis entre interfaces, data e IA, do tipo que eu própria quereria no meu ecrã. Começo por ouvir e fico até estar em produção.",
     "linkedin": "LinkedIn",
     "email": "Email",
     "resume": "CV",
@@ -30,15 +30,15 @@
       "aiMl": "IA & ML"
     },
     "spec": {
-      "roles": "IA & SWE · Estudante de mestrado · Produto & pessoas",
+      "roles": "AI & SWE · Estudante de mestrado · Produto & pessoas",
       "currentlyLabel": "Atualmente",
       "currentlyValue": "AI Solutions, MAP",
       "studyingLabel": "A estudar",
-      "studyingValue": "Ciência da Computação (especialização em Machine Learning), KU",
+      "studyingValue": "Computer Science (especialização em Machine Learning), KU",
       "buildingLabel": "A construir",
-      "buildingValue": "Agentes · RAG · Dashboards",
+      "buildingValue": "Agents · RAG · Dashboards",
       "enjoysLabel": "Gosto de",
-      "enjoysValue": "Produto · Pessoas · Entregar",
+      "enjoysValue": "Produto · Pessoas · Shipping",
       "city": "Copenhaga DK"
     }
   },
@@ -58,7 +58,7 @@
       "role": "AI & Software Engineer",
       "teaser": "Criei agentes de IA, plataformas RAG e chatbots para clientes como a Amorim.",
       "description": "Desenvolvi soluções de IA para clientes externos como a Amorim. Isso incluiu agentes de IA com Microsoft Semantic Kernel e Azure para automatizar os seus fluxos de trabalho, uma plataforma RAG multimodal para pesquisar e etiquetar imagens, vídeo, PDFs e áudio, chatbots que consultam com segurança as bases de dados dos clientes e um pipeline de OCR e LLM que transforma documentos desorganizados em dados estruturados. Internamente, treinei um modelo de recomendação para comparar foundation models com os nossos próprios datasets.",
-      "focus": "Agentes de IA · RAG · OCR · Azure"
+      "focus": "AI agents · RAG · OCR · Azure"
     },
     "pifusion": {
       "role": "Full Stack Developer",
@@ -74,7 +74,7 @@
     "asgDesc": "Website de uma empresa que constrói, repara e vende máquinas para talhos, salsicharias e matadouros desde 2003, com catálogo de produtos, serviços e pedidos de orçamento.",
     "portfolioTitle": "Portfólio",
     "portfolioDesc": "O site em que está. Desenhado e construído de raiz: um hero em formato de ficha técnica, traduções em quatro línguas e atenção à acessibilidade e ao desempenho.",
-    "cherryPickDesc": "Plataforma de recomendação cultural multi-formato. Os utilizadores inserem um livro, filme, série ou álbum e recebem sugestões curadas noutros formatos. Protótipo de hackathon com um redesenho completo em progresso.",
+    "cherryPickDesc": "Plataforma de recomendação cultural multi-formato. Os utilizadores inserem um livro, filme, série ou álbum e recebem sugestões curadas noutros formatos. Protótipo de hackathon com um redesign completo em progresso.",
     "twoAuctionDesc": "Aplicação web que traz a dinâmica de leilões ao vivo para o mundo digital, permitindo aos utilizadores comprar e vender itens com uma experiência segura e interativa para licitantes e vendedores.",
     "source": "GitHub",
     "website": "Website",

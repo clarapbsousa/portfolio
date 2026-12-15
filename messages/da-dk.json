@@ -20,10 +20,10 @@
     "greeting": "Hej, jeg er Clara.",
     "kicker": "AI-ingeniør & konsulent",
     "title": "De fleste af mine bedste features startede som nogens klage.",
-    "subtitle": "Softwareingeniør, der læser Datalogi (Maskinlæring) på KU. Jeg bygger tilgængelige, vedligeholdelsesvenlige produkter på tværs af interfaces, data og AI – den slags, jeg selv ville have på min skærm. Jeg starter med at lytte og bliver, til det er i drift.",
+    "subtitle": "AI-ingeniør, der læser Datalogi (Maskinlæring) på KU. Jeg bygger tilgængelige, vedligeholdelsesvenlige produkter på tværs af interfaces, data og AI – den slags, jeg selv ville have på min skærm. Jeg starter med at lytte og bliver, til det er i drift.",
     "linkedin": "LinkedIn",
-    "sendEmail": "Send e-mail",
-    "myResume": "Mit CV",
+    "email": "E-mail",
+    "resume": "CV",
     "stack": {
       "frontend": "Frontend",
       "backend": "Backend",
@@ -45,8 +45,8 @@
     "present": "nu",
     "map": {
       "role": "AI Solutions Consultant (Student)",
-      "teaser": "Ejer et dashboard fra start til slut, formet sammen med ledere og CTO'er.",
-      "description": "Jeg ejer et dashboard fra start til slut, fra det første design til deployment gennem en CI/CD-pipeline. Undervejs i udviklingen mødes jeg løbende med ledere og CTO'er for at forstå, hvad der bremser dem, omsætter det til features og bliver ved med at forfine værktøjet ud fra deres feedback, indtil det passer til, hvordan deres teams faktisk arbejder."
+      "teaser": "Designede, byggede og leverede et dashboard, som ledere og CTO'er bruger, plus en række mindre værktøjer.",
+      "description": "Jeg designer, bygger og deployer et dashboard fra start til slut, fra den første skitse til produktion gennem en CI/CD-pipeline. Jeg holder løbende sessioner med ledere og CTO'er, omsætter det, der bremser deres teams, til features og leverer forbedringer, indtil værktøjet passer til, hvordan de faktisk arbejder. Ved siden af har jeg også bygget flere mindre værktøjer."
     },
     "armis": {
       "role": "AI & Software Engineer",
@@ -67,7 +67,9 @@
     "cherryPickDesc": "Cross-format kulturel anbefalingsplatform. Brugere indtaster en bog, film, serie eller album og modtager kuraterede valg på tværs af medietyper. Hackathon-prototype med et fuldt redesign i gang.",
     "twoAuctionDesc": "Webapplikation der bringer live-auktionsdynamik online, og gør det muligt for brugere at købe og sælge genstande med en sikker, interaktiv oplevelse for bydere og sælgere.",
     "source": "GitHub",
-    "website": "Website"
+    "website": "Website",
+    "stackLabel": "Stack",
+    "linksLabel": "Links"
   },
   "Contact": {
     "title": "Lad os arbejde sammen",

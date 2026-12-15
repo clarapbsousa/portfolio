@@ -20,10 +20,10 @@
     "greeting": "Hi, ich bin Clara.",
     "kicker": "KI-Ingenieurin & Beraterin",
     "title": "Meine besten Features haben meistens als Beschwerde von jemandem angefangen.",
-    "subtitle": "Softwareentwicklerin, die Informatik (Machine Learning) an der KU studiert . Ich entwickle barrierefreie, wartbare Produkte an der Schnittstelle von Interfaces, Daten und KI – solche, die ich selbst auf meinem Bildschirm haben möchte. Ich fange mit Zuhören an und bleibe, bis es live ist.",
+    "subtitle": "KI-Ingenieurin, die Informatik (Machine Learning) an der KU studiert. Ich entwickle barrierefreie, wartbare Produkte an der Schnittstelle von Interfaces, Daten und KI – solche, die ich selbst auf meinem Bildschirm haben möchte. Ich fange mit Zuhören an und bleibe, bis es live ist.",
     "linkedin": "LinkedIn",
-    "sendEmail": "E-Mail senden",
-    "myResume": "Mein Lebenslauf",
+    "email": "E-Mail",
+    "resume": "Lebenslauf",
     "stack": {
       "frontend": "Frontend",
       "backend": "Backend",
@@ -45,8 +45,8 @@
     "present": "heute",
     "map": {
       "role": "AI Solutions Consultant (Werkstudentin)",
-      "teaser": "Verantwortet ein Dashboard von Anfang bis Ende, gemeinsam mit Managern und CTOs entwickelt.",
-      "description": "Ich verantworte ein Dashboard von Anfang bis Ende, vom ersten Entwurf bis zum Deployment über eine CI/CD-Pipeline. Während der Entwicklung spreche ich regelmäßig mit Managern und CTOs, um zu verstehen, was sie ausbremst, setze das in Features um und verfeinere das Tool mit ihrem Feedback, bis es zur tatsächlichen Arbeitsweise ihrer Teams passt."
+      "teaser": "Ein Dashboard für Manager und CTOs entworfen, gebaut und ausgeliefert – dazu mehrere kleinere Tools.",
+      "description": "Ich entwerfe, entwickle und deploye ein Dashboard von Anfang bis Ende, von der ersten Skizze bis in die Produktion über eine CI/CD-Pipeline. In regelmäßigen Sessions mit Managern und CTOs mache ich aus dem, was ihre Teams ausbremst, Features und liefere Verbesserungen aus, bis das Tool zu ihrer tatsächlichen Arbeitsweise passt. Daneben habe ich auch mehrere kleinere Tools gebaut."
     },
     "armis": {
       "role": "AI & Software Engineer",
@@ -67,7 +67,9 @@
     "cherryPickDesc": "Cross-Format-Kultur-Recommendations-Plattform. Nutzer geben ein Buch, einen Film, eine Serie oder ein Album ein und erhalten kuratierte Empfehlungen über alle Medienformate hinweg. Hackathon-Prototyp mit einem vollständigen Redesign in Arbeit.",
     "twoAuctionDesc": "Webanwendung, die Live-Auktionsdynamiken online bringt und es Nutzern ermöglicht, Gegenstände sicher und interaktiv zu kaufen und zu verkaufen.",
     "source": "GitHub",
-    "website": "Website"
+    "website": "Website",
+    "stackLabel": "Stack",
+    "linksLabel": "Links"
   },
   "Contact": {
     "title": "Lass uns zusammenarbeiten",

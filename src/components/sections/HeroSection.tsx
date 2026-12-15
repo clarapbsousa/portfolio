@@ -53,7 +53,7 @@ export default function HeroSection() {
                             {t("linkedin")}
                         </a>
                         <a href={gmailComposeUrl} className="text-link" target="_blank" rel="noopener noreferrer">
-                            {t("sendEmail")}
+                            {t("email")}
                         </a>
                         <a
                             href="/CV_ClaraSousa.pdf"
@@ -61,7 +61,7 @@ export default function HeroSection() {
                             download="CV_ClaraSousa.pdf"
                             aria-label="Download Clara Sousa CV"
                         >
-                            {t("myResume")}
+                            {t("resume")}
                         </a>
                     </div>
                 </div>

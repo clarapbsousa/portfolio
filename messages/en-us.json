@@ -20,10 +20,10 @@
     "greeting": "Hi, I'm Clara.",
     "kicker": "AI Engineer & Consultant",
     "title": "Most of my best features started as someone's complaint.",
-    "subtitle": "Software engineer studying Computer Science (Machine Learning) at KU. I build accessible, maintainable products across interfaces, data and AI, the kind I'd want on my own screen. I start by listening and stay until it's deployed.",
+    "subtitle": "AI engineer studying Computer Science (Machine Learning) at KU. I build accessible, maintainable products across interfaces, data and AI, the kind I'd want on my own screen. I start by listening and stay until it's deployed.",
     "linkedin": "LinkedIn",
-    "sendEmail": "Send Email",
-    "myResume": "My Resume",
+    "email": "Email",
+    "resume": "Resume",
     "stack": {
       "frontend": "Frontend",
       "backend": "Backend",
@@ -45,8 +45,8 @@
     "present": "Present",
     "map": {
       "role": "AI Solutions Consultant (Student)",
-      "teaser": "Owns a dashboard end to end, shaped with managers and CTOs.",
-      "description": "I own a dashboard from end to end, from the first design to deployment through a CI/CD pipeline. Throughout development, I meet regularly with managers and CTOs to understand what slows them down, turn that into features, and keep refining the tool with their feedback until it fits how their teams actually work."
+      "teaser": "Designed, built and shipped a dashboard used by managers and CTOs, plus a set of smaller tools.",
+      "description": "I design, build and deploy a dashboard end to end, from the first sketch to production through a CI/CD pipeline. I run regular sessions with managers and CTOs, turn what slows their teams down into features, and ship improvements until the tool fits how they actually work. Alongside it, I've built several smaller tools as well."
     },
     "armis": {
       "role": "AI & Software Engineer",
@@ -67,7 +67,9 @@
     "cherryPickDesc": "Cross-format cultural recommendation platform. Users input a book, movie, show, or album and receive curated picks across media types. Hackathon prototype with a full redesign in progress.",
     "twoAuctionDesc": "Web application that brings live auction dynamics online, enabling users to buy and sell items with a secure, interactive experience for bidders and sellers.",
     "source": "GitHub",
-    "website": "Website"
+    "website": "Website",
+    "stackLabel": "Stack",
+    "linksLabel": "Links"
   },
   "Contact": {
     "title": "Let's work together",

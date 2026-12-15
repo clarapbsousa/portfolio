@@ -1,15 +1,15 @@
 "use client";
 
-import Image from "next/image";
+import { Fragment } from "react";
 import { useTranslations } from "next-intl";
 
 type Project = {
     id: string;
     title: string;
     description: string;
+    /** Omitted when unknown: the card then shows only its links row. */
+    stack?: string[];
     links: { label: string; href: string }[];
-    /** Path under /public. Without one, a neutral placeholder frame is shown. */
-    image?: string;
     size: "large" | "side" | "small";
 };
 
@@ -21,6 +21,7 @@ export default function ProjectsSection() {
             id: "populi",
             title: "Populi",
             description: t("populiDesc"),
+            stack: ["TypeScript", "Next.js", "React", "Python"],
             links: [
                 { label: t("website"), href: "https://populi.henriquesf.me/" },
                 { label: t("source"), href: "https://github.com/Populi-Org/populi" },
@@ -38,6 +39,7 @@ export default function ProjectsSection() {
             id: "cherrypick",
             title: "CherryPick",
             description: t("cherryPickDesc"),
+            stack: ["TypeScript", "React", "Node.js", "Appwrite"],
             links: [{ label: t("source"), href: "https://github.com/HenriqueSFernandes/CherryPick" }],
             size: "small",
         },
@@ -45,6 +47,7 @@ export default function ProjectsSection() {
             id: "2auction",
             title: "2Auction",
             description: t("twoAuctionDesc"),
+            stack: ["PHP", "Laravel", "Blade", "PostgreSQL"],
             links: [{ label: t("source"), href: "https://github.com/clarapbsousa/2Auction" }],
             size: "small",
         },
@@ -62,34 +65,32 @@ export default function ProjectsSection() {
 
                 <div className="projects">
                     {projects.map((project) => (
-                        <figure className={`project project--${project.size}`} key={project.id}>
-                            <div className="project-media">
-                                {project.image ? (
-                                    <Image src={project.image} alt="" fill unoptimized className="project-image" />
-                                ) : (
-                                    <span className="project-placeholder" aria-hidden="true">
-                                        {project.title}
-                                    </span>
+                        // Same "spec sheet" language as the hero card.
+                        <article className={`project project--${project.size}`} key={project.id}>
+                            <h3 className="project-title">{project.title}</h3>
+                            <p className="project-desc">{project.description}</p>
+                            <dl className="spec-rows project-specs">
+                                {project.stack && (
+                                    <div className="spec-row">
+                                        <dt>{t("stackLabel")}</dt>
+                                        <dd>{project.stack.join(" · ")}</dd>
+                                    </div>
                                 )}
-                            </div>
-                            <figcaption className="project-caption">
-                                <h3 className="project-title">{project.title}</h3>
-                                <p className="project-desc">{project.description}</p>
-                                <div className="project-links">
-                                    {project.links.map((link) => (
-                                        <a
-                                            key={link.href}
-                                            href={link.href}
-                                            className="text-link"
-                                            target="_blank"
-                                            rel="noopener noreferrer"
-                                        >
-                                            {link.label}
-                                        </a>
-                                    ))}
+                                <div className="spec-row">
+                                    <dt>{t("linksLabel")}</dt>
+                                    <dd className="project-links">
+                                        {project.links.map((link, i) => (
+                                            <Fragment key={link.href}>
+                                                {i > 0 && <span aria-hidden="true"> · </span>}
+                                                <a href={link.href} target="_blank" rel="noopener noreferrer">
+                                                    {link.label}
+                                                </a>
+                                            </Fragment>
+                                        ))}
+                                    </dd>
                                 </div>
-                            </figcaption>
-                        </figure>
+                            </dl>
+                        </article>
                     ))}
                 </div>
             </div>

@@ -56,14 +56,14 @@
     },
     "armis": {
       "role": "AI & Software Engineer",
-      "teaser": "KI-Agenten, RAG-Plattformen und Chatbots für Kunden wie Amorim entwickelt.",
-      "description": "Ich habe KI-Lösungen für externe Kunden wie Amorim entwickelt. Dazu gehörten KI-Agenten mit Microsoft Semantic Kernel und Azure zur Automatisierung ihrer Workflows, eine multimodale RAG-Plattform zum Durchsuchen und Labeln von Bildern, Videos, PDFs und Audio, Chatbots, die Kundendatenbanken sicher abfragen, und eine OCR- und LLM-Pipeline, die unstrukturierte Dokumente in strukturierte Daten verwandelt. Intern habe ich ein Empfehlungsmodell trainiert, um Foundation Models mit unseren eigenen Datensätzen zu vergleichen.",
+      "teaser": "AI Agents, RAG-Plattformen und Chatbots für Kunden wie Amorim entwickelt.",
+      "description": "Ich habe KI-Lösungen für externe Kunden wie Amorim entwickelt. Dazu gehörten AI Agents mit Microsoft Semantic Kernel und Azure zur Automatisierung ihrer Workflows, eine multimodale RAG-Plattform zum Durchsuchen und Labeln von Bildern, Videos, PDFs und Audio, Chatbots, die Kundendatenbanken sicher abfragen, und eine OCR- und LLM-Pipeline, die unstrukturierte Dokumente in strukturierte Data verwandelt. Intern habe ich ein Empfehlungsmodell trainiert, um Foundation Models mit unseren eigenen Datensätzen zu vergleichen.",
       "focus": "AI agents · RAG · OCR · Azure"
     },
     "pifusion": {
       "role": "Full Stack Developer",
       "teaser": "Echtzeit-Monitoring-Oberfläche für Industriemaschinen.",
-      "description": "Ich habe die Frontend-Architektur für die Oberfläche einer industriellen Lagermaschine in React und Next.js geleitet. Mein Fokus lag auf Echtzeit-Datenvisualisierung und Fernüberwachung, und ich habe Rendering und WebSocket-Verbindungen so optimiert, dass die Telemetrie schnell und stabil blieb.",
+      "description": "Ich habe die Frontend-Architektur für die Oberfläche einer industriellen Lagermaschine in React und Next.js geleitet. Mein Fokus lag auf Echtzeit-Data-Visualisierung und Fernüberwachung, und ich habe Rendering und WebSocket-Verbindungen so optimiert, dass die Telemetrie schnell und stabil blieb.",
       "focus": "React · Next.js · WebSockets"
     }
   },

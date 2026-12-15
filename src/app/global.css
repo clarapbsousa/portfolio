@@ -458,8 +458,9 @@ html {
 .exp-card--armis {
   grid-column: 8 / -1;
   grid-row: 1 / span 2;
-  /* Only as tall as its own content, not stretched to the left column. */
-  align-self: start;
+  /* Only as tall as its own content, centered against the left column,
+     so the cards zigzag MAP → Armis → PiFusion. */
+  align-self: center;
 }
 
 /* Projects: stacked file folders. Only the tabs of the folders behind peek out. */

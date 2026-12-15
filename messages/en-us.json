@@ -18,9 +18,9 @@
   },
   "Hero": {
     "greeting": "Hi, I'm Clara.",
-    "kicker": "AI Engineer & Consultant",
+    "kicker": "AI & Software Engineer",
     "title": "Most of my best features started as someone's complaint.",
-    "subtitle": "AI engineer studying Computer Science (Machine Learning) at KU. I build accessible, maintainable products across interfaces, data and AI, the kind I'd want on my own screen. I start by listening and stay until it's deployed.",
+    "subtitle": "AI and software engineer studying Computer Science (Machine Learning) at KU. I build accessible, maintainable products across interfaces, data and AI, the kind I'd want on my own screen. I start by listening and stay until it's deployed.",
     "linkedin": "LinkedIn",
     "email": "Email",
     "resume": "Resume",
@@ -30,13 +30,15 @@
       "aiMl": "AI & ML"
     },
     "spec": {
-      "roles": "AI Engineer · Consultant · Full Stack",
+      "roles": "AI & SWE · MSc student · Product & people",
       "currentlyLabel": "Currently",
       "currentlyValue": "AI Solutions, MAP",
       "studyingLabel": "Studying",
       "studyingValue": "CS (Machine Learning), KU",
       "buildingLabel": "Building",
       "buildingValue": "Agents · RAG · Dashboards",
+      "enjoysLabel": "Enjoys",
+      "enjoysValue": "Product · People · Shipping",
       "city": "Copenhagen DK"
     }
   },

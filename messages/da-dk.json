@@ -18,9 +18,9 @@
   },
   "Hero": {
     "greeting": "Hej, jeg er Clara.",
-    "kicker": "AI-ingeniør & konsulent",
+    "kicker": "AI- & softwareingeniør",
     "title": "De fleste af mine bedste features startede som nogens klage.",
-    "subtitle": "AI-ingeniør, der læser Datalogi (Maskinlæring) på KU. Jeg bygger tilgængelige, vedligeholdelsesvenlige produkter på tværs af interfaces, data og AI – den slags, jeg selv ville have på min skærm. Jeg starter med at lytte og bliver, til det er i drift.",
+    "subtitle": "AI- og softwareingeniør, der læser Datalogi (Maskinlæring) på KU. Jeg bygger tilgængelige, vedligeholdelsesvenlige produkter på tværs af interfaces, data og AI – den slags, jeg selv ville have på min skærm. Jeg starter med at lytte og bliver, til det er i drift.",
     "linkedin": "LinkedIn",
     "email": "E-mail",
     "resume": "CV",
@@ -30,13 +30,15 @@
       "aiMl": "AI & ML"
     },
     "spec": {
-      "roles": "AI-ingeniør · Konsulent · Full Stack",
+      "roles": "AI & SWE · Kandidatstuderende · Produkt & mennesker",
       "currentlyLabel": "Lige nu",
       "currentlyValue": "AI Solutions, MAP",
       "studyingLabel": "Studerer",
       "studyingValue": "Datalogi (Maskinlæring), KU",
       "buildingLabel": "Bygger",
       "buildingValue": "Agenter · RAG · Dashboards",
+      "enjoysLabel": "Kan lide",
+      "enjoysValue": "Produkt · Mennesker · Levering",
       "city": "København DK"
     }
   },

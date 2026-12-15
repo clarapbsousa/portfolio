@@ -18,9 +18,9 @@
   },
   "Hero": {
     "greeting": "Hi, ich bin Clara.",
-    "kicker": "KI-Ingenieurin & Beraterin",
+    "kicker": "KI- & Softwareingenieurin",
     "title": "Meine besten Features haben meistens als Beschwerde von jemandem angefangen.",
-    "subtitle": "KI-Ingenieurin, die Informatik (Machine Learning) an der KU studiert. Ich entwickle barrierefreie, wartbare Produkte an der Schnittstelle von Interfaces, Daten und KI – solche, die ich selbst auf meinem Bildschirm haben möchte. Ich fange mit Zuhören an und bleibe, bis es live ist.",
+    "subtitle": "KI- und Softwareingenieurin, die Informatik (Machine Learning) an der KU studiert. Ich entwickle barrierefreie, wartbare Produkte an der Schnittstelle von Interfaces, Daten und KI – solche, die ich selbst auf meinem Bildschirm haben möchte. Ich fange mit Zuhören an und bleibe, bis es live ist.",
     "linkedin": "LinkedIn",
     "email": "E-Mail",
     "resume": "Lebenslauf",
@@ -30,13 +30,15 @@
       "aiMl": "KI & ML"
     },
     "spec": {
-      "roles": "KI-Ingenieurin · Beraterin · Full Stack",
+      "roles": "KI & SWE · Masterstudentin · Produkt & Menschen",
       "currentlyLabel": "Aktuell",
       "currentlyValue": "AI Solutions, MAP",
       "studyingLabel": "Studium",
       "studyingValue": "Informatik (ML), KU",
       "buildingLabel": "Entwickle",
       "buildingValue": "Agenten · RAG · Dashboards",
+      "enjoysLabel": "Mag",
+      "enjoysValue": "Produkt · Menschen · Ausliefern",
       "city": "Kopenhagen DK"
     }
   },

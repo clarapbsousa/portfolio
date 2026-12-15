@@ -9,6 +9,55 @@
   --forest: #4a5d4e;
   --sand: #d4c4b0;
   --border: #e5e2da;
+
+  /* Card paper, shadows and tints: tokens so dark mode can swap them. */
+  --paper: #fff;
+  --paper-back: color-mix(in srgb, var(--paper) 55%, var(--surface));
+  --rust-tint: rgba(184, 92, 56, 0.08);
+  --rust-tint-strong: rgba(184, 92, 56, 0.12);
+  --sheen: rgba(255, 255, 255, 0.55);
+  --shadow-menu: 0 4px 12px rgba(0, 0, 0, 0.06);
+  --shadow-soft: 0 1px 2px rgba(26, 26, 26, 0.03);
+  --shadow-card:
+    0 1px 2px rgba(26, 26, 26, 0.03),
+    0 18px 40px -20px rgba(26, 26, 26, 0.12);
+  --shadow-card-lift:
+    0 1px 2px rgba(26, 26, 26, 0.04),
+    0 30px 60px -24px rgba(26, 26, 26, 0.22);
+  --shadow-folder:
+    0 1px 2px rgba(26, 26, 26, 0.03),
+    0 18px 40px -20px rgba(26, 26, 26, 0.14);
+  color-scheme: light;
+}
+
+/* Dark mode: warm espresso. <html data-theme> is set before paint by the script in layout.tsx. */
+:root[data-theme="dark"] {
+  --bg: #1b1814;
+  --surface: #221e1a;
+  --text: #ede6da;
+  --text-muted: #a99f92;
+  --rust: #dd7d55;
+  --forest: #7d9682;
+  --sand: #6e604f;
+  --border: #3a332c;
+
+  --paper: #25211c;
+  --paper-back: #201c18;
+  --rust-tint: rgba(221, 125, 85, 0.12);
+  --rust-tint-strong: rgba(221, 125, 85, 0.18);
+  --sheen: rgba(255, 236, 214, 0.16);
+  --shadow-menu: 0 6px 18px rgba(0, 0, 0, 0.4);
+  --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-card:
+    0 1px 2px rgba(0, 0, 0, 0.25),
+    0 18px 40px -20px rgba(0, 0, 0, 0.55);
+  --shadow-card-lift:
+    0 1px 2px rgba(0, 0, 0, 0.3),
+    0 30px 60px -24px rgba(0, 0, 0, 0.7);
+  --shadow-folder:
+    0 1px 2px rgba(0, 0, 0, 0.25),
+    0 18px 40px -20px rgba(0, 0, 0, 0.6);
+  color-scheme: dark;
 }
 
 * {
@@ -19,6 +68,8 @@
 
 html {
   scroll-behavior: smooth;
+  /* Also paints the page while the translations load, so there is no light flash in dark mode. */
+  background: var(--bg);
 }
 
 .portfolio-page {
@@ -86,6 +137,42 @@ html {
   height: 36px;
 }
 
+/* Theme toggle + language switcher share one row, at the same height. */
+.site-header__actions {
+  display: flex;
+  align-items: stretch;
+  gap: 0.5rem;
+}
+
+.site-header__actions .language-switcher {
+  display: flex;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.1rem;
+  padding: 0 0.5rem;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.theme-toggle:hover,
+.theme-toggle:focus-visible {
+  border-color: var(--rust);
+  color: var(--rust);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--rust);
+  outline-offset: 2px;
+}
+
 /* Language Switcher */
 .language-switcher {
   position: relative;
@@ -128,7 +215,7 @@ html {
   background: var(--bg);
   border: 1px solid var(--border);
   border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  box-shadow: var(--shadow-menu);
   padding: 0.25rem;
   min-width: 120px;
   z-index: 200;
@@ -150,12 +237,12 @@ html {
 }
 
 .language-switcher-option:hover {
-  background: rgba(184, 92, 56, 0.08);
+  background: var(--rust-tint);
   color: var(--rust);
 }
 
 .language-switcher-option.active {
-  background: rgba(184, 92, 56, 0.12);
+  background: var(--rust-tint-strong);
   color: var(--rust);
   font-weight: 600;
 }
@@ -223,11 +310,9 @@ html {
   position: relative;
   z-index: 1;
   width: min(100%, 27rem);
-  background: #fff;
+  background: var(--paper);
   border: 1px solid var(--border);
-  box-shadow:
-    0 1px 2px rgba(26, 26, 26, 0.03),
-    0 18px 40px -20px rgba(26, 26, 26, 0.12);
+  box-shadow: var(--shadow-card);
   padding: 1.25rem 1.5rem 0.5rem;
   font-family: "Libre Franklin", sans-serif;
   font-size: 0.68rem;
@@ -248,9 +333,7 @@ html {
     transform 0.12s ease-out,
     box-shadow 0.3s ease-out;
   /* The card lifts a little while it follows the cursor. */
-  box-shadow:
-    0 1px 2px rgba(26, 26, 26, 0.04),
-    0 30px 60px -24px rgba(26, 26, 26, 0.22);
+  box-shadow: var(--shadow-card-lift);
 }
 
 /* A faint sheen that follows the cursor across the paper. */
@@ -261,8 +344,8 @@ html {
   pointer-events: none;
   background: radial-gradient(
     circle at var(--glare-x, 50%) var(--glare-y, 0%),
-    rgba(255, 255, 255, 0.55),
-    rgba(255, 255, 255, 0) 55%
+    var(--sheen),
+    transparent 55%
   );
   mix-blend-mode: soft-light;
   opacity: 0;
@@ -391,11 +474,9 @@ html {
 .paper-card {
   display: flex;
   flex-direction: column;
-  background: #fff;
+  background: var(--paper);
   border: 1px solid var(--border);
-  box-shadow:
-    0 1px 2px rgba(26, 26, 26, 0.03),
-    0 18px 40px -20px rgba(26, 26, 26, 0.12);
+  box-shadow: var(--shadow-card);
   padding: 2.25rem 2.25rem 0.75rem;
 }
 
@@ -467,7 +548,6 @@ html {
 .folders {
   --peek: 16px;
   --tab-h: 2.4rem;
-  --paper-back: color-mix(in srgb, #fff 55%, var(--surface));
   --ease-folder: cubic-bezier(0.22, 1, 0.36, 1);
   display: grid;
   /* Room above the front folder for the tabs and edges of the ones behind it. */
@@ -524,7 +604,7 @@ html {
 }
 
 .folder.is-active .folder-tab {
-  background: #fff;
+  background: var(--paper);
   color: var(--text);
   font-weight: 600;
   cursor: default;
@@ -534,15 +614,13 @@ html {
 
 .folder-body {
   background: var(--paper-back);
-  box-shadow: 0 1px 2px rgba(26, 26, 26, 0.03);
+  box-shadow: var(--shadow-soft);
   transition: background 0.3s, box-shadow 0.3s;
 }
 
 .folder.is-active .folder-body {
-  background: #fff;
-  box-shadow:
-    0 1px 2px rgba(26, 26, 26, 0.03),
-    0 18px 40px -20px rgba(26, 26, 26, 0.14);
+  background: var(--paper);
+  box-shadow: var(--shadow-folder);
 }
 
 .folder-content {

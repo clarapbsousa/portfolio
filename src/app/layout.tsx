@@ -12,13 +12,20 @@ export const metadata: Metadata = {
   },
 };
 
+// Runs before first paint: a saved choice wins, otherwise follow the device setting.
+// Keep the storage key in sync with ThemeToggle.
+const themeScript = `try{var t=localStorage.getItem("portfolio-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.dataset.theme=t}catch(e){}`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body className="antialiased">
         <I18nProvider>
           {children}

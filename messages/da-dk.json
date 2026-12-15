@@ -93,5 +93,9 @@
     "portuguese": "Português",
     "german": "Deutsch",
     "danish": "Dansk"
+  },
+  "Theme": {
+    "toDark": "Skift til mørk tilstand",
+    "toLight": "Skift til lys tilstand"
   }
 }

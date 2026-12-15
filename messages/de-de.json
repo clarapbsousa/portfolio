@@ -93,5 +93,9 @@
     "portuguese": "Português",
     "german": "Deutsch",
     "danish": "Dansk"
+  },
+  "Theme": {
+    "toDark": "Zum dunklen Modus wechseln",
+    "toLight": "Zum hellen Modus wechseln"
   }
 }

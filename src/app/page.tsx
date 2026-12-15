@@ -2,7 +2,7 @@ import HomeShell from "@/components/providers/HomeShell";
 import HeroSection from "@/components/sections/HeroSection";
 import ExperienceSection from "@/components/sections/ExperienceSection";
 import ProjectsSection from "@/components/sections/ProjectsSection";
-import ContactSection from "@/components/sections/ContactSection";
+import ContactFooter from "@/components/sections/ContactFooter";
 
 export default function Home() {
     return (
@@ -10,7 +10,7 @@ export default function Home() {
             <HeroSection />
             <ExperienceSection />
             <ProjectsSection />
-            <ContactSection />
+            <ContactFooter />
         </HomeShell>
     );
 }

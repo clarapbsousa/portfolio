@@ -808,44 +808,63 @@ html {
   padding: 2.75rem 2.75rem 1rem;
 }
 
-/* Contact */
-.contact {
-  text-align: center;
-}
-
-.contact h2 {
-  font-family: "Source Serif 4", serif;
-  font-size: 2.5rem;
-  font-weight: 400;
-  line-height: 1.2;
-  margin-bottom: 1.5rem;
-}
-
-.contact-text {
-  font-family: "Source Serif 4", serif;
-  font-size: 1.2rem;
-  line-height: 1.6;
-  color: var(--text-muted);
-  margin-bottom: 1rem;
-}
-
-.contact-links {
-  display: flex;
-  justify-content: center;
-  gap: 2rem;
-  margin-top: 2rem;
-  font-family: "Source Serif 4", serif;
-  font-size: 1.1rem;
-}
-
+/* Contact footer: one quiet closing block (heading, email, links, copyright) */
 .site-footer {
-  padding: 2rem 0 2.5rem;
-  text-align: center;
+  padding: 6.5rem 0 3rem;
+}
+
+.footer-title {
+  font-family: "Source Serif 4", serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+/* The email is the main action, so it's the largest thing in the footer. */
+.footer-email {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-family: "Source Serif 4", serif;
+  font-size: clamp(1.6rem, 4.2vw, 3.25rem);
+  line-height: 1.15;
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--sand);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  overflow-wrap: anywhere;
+  transition: color 0.2s, text-decoration-color 0.2s;
+}
+
+.footer-email:hover,
+.footer-email:focus-visible {
+  color: var(--rust);
+  text-decoration-color: var(--rust);
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem 2rem;
+  margin-top: 4rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  font-family: "Source Serif 4", serif;
+  font-size: 1.05rem;
+}
+
+.footer-copyright {
   color: var(--text-muted);
   font-size: 0.8rem;
   letter-spacing: 0.04em;
-  border-top: 1px solid var(--border);
-  margin: 0 3rem;
 }
 
 /* Responsive */
@@ -988,16 +1007,20 @@ html {
     overflow-wrap: normal;
   }
 
-  .contact h2 {
-    font-size: 2rem;
-  }
-
-  .contact-links {
-    gap: 1.5rem;
-  }
-
   .site-footer {
-    margin: 0 1.5rem;
+    padding: 4.5rem 0 2.5rem;
+    text-align: center;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 3rem;
+  }
+
+  .footer-links {
+    justify-content: center;
+    gap: 0.5rem 1.5rem;
   }
 }
 
@@ -1017,6 +1040,7 @@ html {
   }
 
   .text-link,
+  .footer-email,
   .card-links a,
   .folder,
   .folder-tab,

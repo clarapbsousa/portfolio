@@ -32,7 +32,7 @@ export default function HomeShell({ children }: HomeShellProps) {
 
 	useEffect(() => {
 		const sections = Array.from(
-			document.querySelectorAll<HTMLElement>("section[id]")
+			document.querySelectorAll<HTMLElement>("section[id], footer[id]")
 		);
 
 		if (!("IntersectionObserver" in window) || sections.length === 0) {
@@ -59,7 +59,19 @@ export default function HomeShell({ children }: HomeShellProps) {
 
 		sections.forEach((section) => observer.observe(section));
 
-		return () => observer.disconnect();
+		// The contact footer is short and never reaches the middle of the viewport,
+		// so mark it active once the page is scrolled to the bottom.
+		const onScroll = () => {
+			const atBottom =
+				window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+			if (atBottom) setActiveSection("contact");
+		};
+		window.addEventListener("scroll", onScroll, { passive: true });
+
+		return () => {
+			observer.disconnect();
+			window.removeEventListener("scroll", onScroll);
+		};
 	}, []);
 
 	const handleNavClick = (id: SectionId) => {
@@ -102,9 +114,6 @@ export default function HomeShell({ children }: HomeShellProps) {
 			/>
 			<main className="main-content">
 				{children}
-				<footer className="site-footer">
-					<p>{t("Footer.copyright")}</p>
-				</footer>
 			</main>
 		</div>
 	);

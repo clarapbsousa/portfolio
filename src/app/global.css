@@ -30,19 +30,19 @@
   color-scheme: light;
 }
 
-/* Dark mode: warm espresso. <html data-theme> is set before paint by the script in layout.tsx. */
+/* Dark mode: warm charcoal. <html data-theme> is set before paint by the script in layout.tsx. */
 :root[data-theme="dark"] {
-  --bg: #1b1814;
-  --surface: #221e1a;
+  --bg: #1a1817;
+  --surface: #211f1e;
   --text: #ede6da;
-  --text-muted: #a99f92;
+  --text-muted: #a8a29d;
   --rust: #dd7d55;
   --forest: #7d9682;
-  --sand: #6e604f;
-  --border: #3a332c;
+  --sand: #655d58;
+  --border: #3a3634;
 
-  --paper: #25211c;
-  --paper-back: #201c18;
+  --paper: #262322;
+  --paper-back: #1f1d1c;
   --rust-tint: rgba(221, 125, 85, 0.12);
   --rust-tint-strong: rgba(221, 125, 85, 0.18);
   --sheen: rgba(255, 236, 214, 0.16);

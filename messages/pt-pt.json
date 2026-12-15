@@ -19,7 +19,7 @@
   "Hero": {
     "greeting": "Olá, sou a Clara.",
     "kicker": "AI & Software Engineer",
-    "title": "A maioria das minhas melhores funcionalidades começou como a queixa de alguém.",
+    "title": "A maioria das minhas melhores features começou como a queixa de alguém.",
     "subtitle": "AI & Software Engineer a estudar Computer Science (Machine Learning) na KU. Construo produtos acessíveis e sustentáveis entre interfaces, data e IA, do tipo que eu própria quereria no meu ecrã. Começo por ouvir e fico até estar em produção.",
     "linkedin": "LinkedIn",
     "email": "Email",
@@ -70,7 +70,7 @@
   "Projects": {
     "title": "Projetos Selecionados",
     "viewAll": "Ver Todos no GitHub →",
-    "populiDesc": "Uma plataforma para ajudar os cidadãos a encontrar informação concisa, estruturada e imparcial sobre os políticos que elegem. Inclui perfis de deputados, propostas legislativas e um assistente de chat com IA para opiniões políticas mais informadas.",
+    "populiDesc": "Uma plataforma para ajudar os cidadãos a encontrar informação concisa, estruturada e imparcial sobre os políticos que elegem. As features incluem perfis de deputados, propostas legislativas e um assistente de chat com IA para opiniões políticas mais informadas.",
     "asgDesc": "Website de uma empresa que constrói, repara e vende máquinas para talhos, salsicharias e matadouros desde 2003, com catálogo de produtos, serviços e pedidos de orçamento.",
     "portfolioTitle": "Portfólio",
     "portfolioDesc": "O site em que está. Desenhado e construído de raiz: um hero em formato de ficha técnica, traduções em quatro línguas e atenção à acessibilidade e ao desempenho.",

@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 
-const emailAddress = "clara.barros.sousa@gmail.com";
+const emailAddress = "clarapbsousa@gmail.com";
 
 /**
  * Contact and copyright in one footer. Keeps id="contact" so the header's
@@ -15,10 +15,10 @@ export default function ContactFooter() {
         <footer id="contact" className="site-footer">
             <div className="container container--wide">
                 <h2 className="footer-title">{t("Contact.title")}</h2>
-                <a href={`mailto:${emailAddress}`} className="footer-email">
-                    {emailAddress}
-                </a>
-                <div className="footer-bottom">
+                <div className="footer-main">
+                    <a href={`mailto:${emailAddress}`} className="footer-email">
+                        {emailAddress}
+                    </a>
                     <div className="footer-links">
                         <a href="https://linkedin.com/in/clarapbsousa" className="text-link" target="_blank" rel="noopener noreferrer">
                             {t("Contact.linkedin")}
@@ -35,8 +35,8 @@ export default function ContactFooter() {
                             {t("Hero.resume")}
                         </a>
                     </div>
-                    <p className="footer-copyright">{t("Footer.copyright")}</p>
                 </div>
+                <p className="footer-copyright">{t("Footer.copyright")}</p>
             </div>
         </footer>
     );

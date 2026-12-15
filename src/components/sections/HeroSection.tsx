@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import { useTranslations } from "next-intl";
 
-const emailAddress = "clara.barros.sousa@gmail.com";
+const emailAddress = "clarapbsousa@gmail.com";
 const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${emailAddress}`;
 const linkedinUrl = "https://linkedin.com/in/clarapbsousa";
 

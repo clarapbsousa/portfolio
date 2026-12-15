@@ -121,7 +121,7 @@ export default function Header({
 							Li
 						</a>
 					</div>
-					<div className="sidebar-email">clara.barros.sousa@gmail.com</div>
+					<div className="sidebar-email">clarapbsousa@gmail.com</div>
 				</div>
 			</aside>
 		</>
